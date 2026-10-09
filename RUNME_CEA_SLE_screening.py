@@ -38,17 +38,20 @@ def create_compound_from_smiles(input_smiles: str) -> Compound:
 
     t_fus_mean = float(row["Melting Temperature [K]"])
     t_fus_stdev = float(row["Melting Temperature STDEV [K]"])
-    val = np.random.normal(t_fus_mean+40.0, t_fus_stdev)
+    val = np.random.normal(t_fus_mean, t_fus_stdev)
+    # val = t_fus_mean
     sampled_t_fus = val if val > 0 else np.finfo(float).eps
 
     h_fus_mean = float(row["Enthalpy of Fusion [kJ/mol]"]) * 1000.0
     h_fus_stdev = float(row["Enthalpy of Fusion STDEV [kJ/mol]"]) * 1000.0
     val2 = np.random.normal(h_fus_mean, h_fus_stdev)
-    sampled_h_fus = val2 if val2  > 0 else np.finfo(float).eps
+    # val2 = h_fus_mean
+    sampled_h_fus = val2 if val2  > 0 else 2000.0
 
     h_f_mean = float(row["Enthalpy of Formation [kJ/mol]"]) * 1000.0
     h_f_stdev = float(row["Enthalpy of Formation STDEV [kJ/mol]"]) * 1000.0
     val3 = np.random.normal(h_f_mean, h_f_stdev)
+    # val3 = h_f_mean
     sampled_h_f = val3
 
     return Compound(
@@ -66,8 +69,8 @@ if __name__ == "__main__":
     model_name = "TestRSME000223"
     trainModel = False
     num_points = 101
-    output_dir = "data/output/ALL3_TestRMSE00241/CEA_SLE/testing"
-    num_samples = 10
+    output_dir = "data/output/ALL3_TestRMSE00241/CEA_SLE/testing/1000samples"
+    num_samples = 1000
 
     # ====================================================================================
     # Train/load model
@@ -115,70 +118,63 @@ if __name__ == "__main__":
                 if not row_smiles:
                     continue
                     
-                try:
-                    # Generate the dynamic compound arrays using the SMILES strings directly
-                    compounds_list = [create_compound_from_smiles(s) for s in row_smiles]
-                    
-                    # Use the display symbols to format a clean filename string
-                    system_label = "_".join([c.name for c in compounds_list])
-                    print(f" -> Sweeping system [{idx+1}]: {system_label}")
-                    
-                    # Build your uniform mixture engine
-                    mixture = Mixture(compounds=compounds_list)
+                # try:
+                # Generate the dynamic compound arrays using the SMILES strings directly
+                compounds_list = [create_compound_from_smiles(s) for s in row_smiles]
+                
+                # Use the display symbols to format a clean filename string
+                system_label = "_".join([c.name for c in compounds_list])
+                print(f" -> Sweeping system [{idx+1}]: {system_label}")
+                
+                # Build your uniform mixture engine
+                mixture = Mixture(compounds=compounds_list)
 
-                    # Generate the composition matrix
-                    x_grid_matrix = generate_x_grid(num_components=mixture.num_components, steps=num_points)
+                # Generate the composition matrix
+                x_grid_matrix = generate_x_grid(num_components=mixture.num_components, steps=num_points)
 
-                    records = []
+                records = []
 
-                    # 3. Sweep across the N-dimensional composition matrix
-                    for x_vec in x_grid_matrix:
-                        # Pass the current composition row vector (e.g., [0.2, 0.5, 0.3]) to the state machine
-                        mixture.set_composition(x=x_vec, use_hanna=True, gamma_scaling_alpha=[-0.1,-0.1], steepness_k=1)
+                # 3. Sweep across the N-dimensional composition matrix
+                for x_vec in x_grid_matrix:
+                    # Pass the current composition row vector (e.g., [0.2, 0.5, 0.3]) to the state machine
+                    mixture.set_composition(x=x_vec, use_gamma=True, csv_filepath="data/input/Activity Coefficients/Data_ammonia borane_tetrabutylammonium borohydride_Iter3.csv")
+
+                    # Safely extract properties on-the-fly with a fallback catch
+                    # try:
+                    current_isp = mixture.isp[2]
+                    current_t_adi = mixture.T_adi[0]
+                    current_c_star = mixture.c_star[0]
+                    # except Exception:
+                    #     current_isp = np.nan
+                    #     current_t_adi = np.nan
+                    #     current_c_star = np.nan
+
+                    # 5. Build a dynamic row record mapping compositions back to column names cleanly
+                    row_record = {}
+                    for i, name in enumerate(mixture.names):
+                        row_record[f"{name} Molar Composition \n[%]"] = x_vec[i]
+                        # If your Mixture class tracks liquidus temperatures per component:
+                        row_record[f"{name} Liquidus Temperature \n[K]"] = mixture.T_liq[i]
+
+                        row_record[f"{name} Activity Coefficient \n[-]"] = mixture.current_gamma[i]
                         
-                        # Safely extract properties on-the-fly with a fallback catch
-                        try:
-                            current_isp = mixture.isp[2]
-                            current_t_adi = mixture.T_adi[0]
-                            current_c_star = mixture.c_star[0]
-                        except Exception:
-                            current_isp = np.nan
-                            current_t_adi = np.nan
-                            current_c_star = np.nan
-
-                        # 5. Build a dynamic row record mapping compositions back to column names cleanly
-                        row_record = {}
-                        for i, name in enumerate(mixture.names):
-                            row_record[f"{name} Molar Composition \n[%]"] = x_vec[i]
-                            # If your Mixture class tracks liquidus temperatures per component:
-                            row_record[f"{name} Liquidus Temperature \n[K]"] = mixture.T_liq[i]
-
-                            row_record[f"{name} Activity Coefficient \n[-]"] = mixture.current_gamma[i]
-                            
-                        # Append the thermodynamic metrics
-                        row_record["Solid-Liquid Equilibrium Temperature \n[K]"] = mixture.T_fus
-                        row_record["Adiabatic Flame Temperature \n[K]"] = current_t_adi
-                        row_record["Characteristic Velocity \n[m/s]"] = current_c_star
-                        row_record["Specific Impulse \n[s]"] = current_isp
-                        
-                        records.append(row_record)
-
-                    # 6. Convert to DataFrame and save to CSV
-                    df_results = pd.DataFrame(records)
+                    # Append the thermodynamic metrics
+                    row_record["Solid-Liquid Equilibrium Temperature \n[K]"] = mixture.T_fus
+                    row_record["Adiabatic Flame Temperature \n[K]"] = current_t_adi
+                    row_record["Characteristic Velocity \n[m/s]"] = current_c_star
+                    row_record["Specific Impulse \n[s]"] = current_isp
                     
-                    system_label = "_".join(mixture.names)
-                    filename = f"{system_label}_{sample}.csv"
+                    records.append(row_record)
 
-                    os.makedirs(output_dir, exist_ok=True)
-                    df_results.to_csv(os.path.join(output_dir, filename), index=False)
+                # 6. Convert to DataFrame and save to CSV
+                df_results = pd.DataFrame(records)
+                
+                system_label = "_".join(mixture.names)
+                filename = f"{system_label}_{sample}.csv"
+
+                os.makedirs(output_dir, exist_ok=True)
+                df_results.to_csv(os.path.join(output_dir, filename), index=False)
                         
-                except Exception as e:
-                    print(f"Skipping index row {idx} due to calculation error: {e}")
+                # except Exception as e:
+                #     print(f"Skipping index row {idx} due to calculation error: {e}")
 
-            
-
-    # plotScreeningResults(results_dir=output_dir, 
-    #                     y1_col="Solid-Liquid Equilibrium Temperature \n[K]", 
-    #                     y2_col="Specific Impulse \n[s]",
-    #                     y1_label="SLE Temperature (K)", 
-    #                     y2_label="Isp (s)")

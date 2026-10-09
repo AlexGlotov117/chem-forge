@@ -193,3 +193,36 @@ class MTGPR_Tm_Hfus_Hf:
             "dH_f": dH_f_mean,
             "dH_f_std": dH_f_std
         }
+
+    def predict_from_features(self, X_array, task="T_m"):
+        """Predict target properties directly from feature vectors X (shape: N x 44)."""
+        if not self.is_trained:
+            self.load_model()
+
+        # Ensure evaluation mode
+        self.pipeline.model.eval()
+        self.pipeline.likelihood.eval()
+
+        # Convert DataFrame to NumPy array if necessary
+        if hasattr(X_array, "values"):
+            X_val = X_array.values
+        else:
+            X_val = np.asarray(X_array)
+
+        with torch.no_grad(), gpytorch.settings.fast_pred_var():
+            means, stds, _, _ = self.pipeline.predict(X_val)
+
+        dS_mean = means[:, 0]
+        dH_fus_mean = means[:, 1]
+        dH_f_mean = means[:, 2]
+
+        if task == "T_m":
+            return dH_fus_mean / dS_mean
+        elif task == "dH_fus":
+            return dH_fus_mean
+        elif task == "dH_f":
+            return dH_f_mean
+        elif task == "dS":
+            return dS_mean
+        else:
+            raise ValueError(f"Unknown task: {task}")

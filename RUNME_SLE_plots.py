@@ -4,14 +4,27 @@ import pandas as pd
 import numpy as np
 import re
 
-# plot_mode = "with_experimental"
-plot_mode = "all_without_experimental"
+plot_mode = "with_experimental"
+# plot_mode = "all_without_experimental"
 
 # Define paths
-output_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/testing")
-save_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/testing")
+output_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/testing/1000samples")
+save_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/testing/1000samples")
+# output_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/examples")
+# save_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/examples")
 xlsx_path = "data/input/pureComponents.xlsx"
 sheet_name = "Binary Input"
+
+CHEMICAL_SYMBOLS = {
+    "ammonia borane": "AB",
+    "tetramethylammonium borohydride": "TMABH",
+    "tetraethylammonium borohydride": "TEABH",
+    "tetrapropylammonium borohydride": "TPABH",
+    "tetrabutylammonium borohydride": "TBABH",
+}
+
+lower_padding = 0.5
+upper_padding = 0.1
 
 # Create output folder for plots if it doesn't exist
 save_dir.mkdir(parents=True, exist_ok=True)
@@ -103,20 +116,34 @@ for system_base_name, file_paths in system_groups.items():
     t_lower = t_mean - t_std
     t_upper = t_mean + t_std
 
+    DEFAULT_Y_LABEL = "SLE Temperature [K]"
+    Y_LABEL_OVERRIDES = {
+        # System base name -> desired y-label (or None / "" to hide)
+        "ammonia borane_tetramethylammonium borohydride": "SLE Temperature [K]",
+        "ammonia borane_tetraethylammonium borohydride": "",  # No y-axis label
+        "ammonia borane_tetrapropylammonium borohydride": "",     # No y-axis label
+        "ammonia borane_tetrabutylammonium borohydride": "",
+        # "ammonia borane_tetrapropylammonium borohydride": "Custom SLE Temp [K]", # Example custom label
+    }
+    ylabel_to_use = Y_LABEL_OVERRIDES.get(system_base_name, DEFAULT_Y_LABEL)
+
     # 4. Plotting
-    fig, ax = plt.subplots(figsize=(7, 5), dpi=120)
+    if ylabel_to_use:
+        fig, ax = plt.subplots(figsize=(3, 3), dpi=120)
+    else:
+        fig, ax = plt.subplots(figsize=(2.6, 3), dpi=120)
 
     # Plot Monte Carlo mean line
-    ax.plot(x_pred, t_mean, label="Monte Carlo Mean", color="#1f77b4", linewidth=2)
+    ax.plot(x_pred, t_mean, label="MC $\mu$", color="#555960", linewidth=2)
 
     # Plot Monte Carlo uncertainty spread shading (±1 std)
     ax.fill_between(
         x_pred,
         t_lower,
         t_upper,
-        color="#1f77b4",
+        color="#9D9795",
         alpha=0.3,
-        label="Monte Carlo Spread",
+        label="MC 2$\sigma$",
     )
 
     # Conditionally plot experimental points
@@ -132,21 +159,31 @@ for system_base_name, file_paths in system_groups.items():
         ax.scatter(
             x_exp,
             t_exp,
-            color="#d62728",
-            edgecolor="black",
+            color="#000000",
+            edgecolor="none",
             s=50,
             zorder=5,
-            label="Experimental Data",
+            label="Lit.",
         )
 
+    # Only apply y-label if it's non-empty and not None
+    if ylabel_to_use:
+        ax.set_ylabel(ylabel_to_use, fontsize=11)
+    else:
+        ax.set_ylabel("")
+    
+    comp1_symbol = CHEMICAL_SYMBOLS.get(comp1.lower(), comp1)
+    comp2_symbol = CHEMICAL_SYMBOLS.get(comp2.lower(), comp2)
     # Formatting
-    ax.set_xlabel(f"Mole Fraction {comp1} ($x_1$)", fontsize=11)
-    ax.set_ylabel("Temperature [K]", fontsize=11)
-    ax.set_title(f"SLE Phase Diagram: {comp1} + {comp2}", fontsize=12, fontweight="bold")
+    # ax.set_xlabel(f"Mole Fraction {comp1} ($x_1$)", fontsize=11)
+    # ax.set_xlabel(f"Mole Fraction EDA [-]", fontsize=11)
+    ax.set_title(f"{comp1_symbol} / {comp2_symbol}", fontsize=12, fontweight="bold")
+    # ax.set_title(f"EDA / Im", fontsize=12, fontweight="bold")
     ax.set_xlim(0, 1)
     ax.grid(True, linestyle="--", alpha=0.5)
     ax.legend(frameon=True, loc="best")
-
+    # ax.set_ylim(min(t_lower)-(max(t_upper)-min(t_lower))*lower_padding,max(t_upper)+(max(t_upper)-min(t_lower))*upper_padding)
+    ax.set_ylim(200, 600)
     fig.tight_layout()
 
     # Save figure

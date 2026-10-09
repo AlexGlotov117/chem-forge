@@ -4,14 +4,16 @@ import pandas as pd
 import numpy as np
 import re
 
-# plot_mode = "with_experimental"
-plot_mode = "all_without_experimental"
+plot_mode = "with_experimental"
+# plot_mode = "all_without_experimental"
 
 # Define paths
-output_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/testing")
-save_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/testing")
+output_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/testing/1000samples")
+save_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/testing/1000samples")
+# output_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/examples")
+# save_dir = Path("data/output/ALL3_TestRMSE00241/CEA_SLE/examples")
 xlsx_path = "data/input/pureComponents.xlsx"
-sheet_name = "Binary Input"
+sheet_name = "Specific Impulse"
 
 # Create output folder for plots if it doesn't exist
 save_dir.mkdir(parents=True, exist_ok=True)
@@ -19,7 +21,7 @@ save_dir.mkdir(parents=True, exist_ok=True)
 CEA_TARGETS = {
     "Adiabatic Flame Temperature": {
         "search_key": "adiabatic flame temperature",
-        "ylabel": "Adiabatic Flame Temperature [K]",
+        "ylabel": "Flame Temperature [K]",
         "filename_tag": "FlameTemp",
     },
     "Characteristic Velocity": {
@@ -32,6 +34,14 @@ CEA_TARGETS = {
         "ylabel": "Specific Impulse [s]",
         "filename_tag": "Isp",
     },
+}
+
+CHEMICAL_SYMBOLS = {
+    "ammonia borane": "AB",
+    "tetramethylammonium borohydride": "TMABH",
+    "tetraethylammonium borohydride": "TEABH",
+    "tetrapropylammonium borohydride": "TPABH",
+    "tetrabutylammonium borohydride": "TBABH",
 }
 
 # 1. Load Experimental Data (only if needed)
@@ -123,18 +133,32 @@ for system_base_name, file_paths in system_groups.items():
         y_lower = y_mean - y_std
         y_upper = y_mean + y_std
 
-        # Plotting
-        fig, ax = plt.subplots(figsize=(7, 5), dpi=120)
+        DEFAULT_Y_LABEL = meta["ylabel"]
+        Y_LABEL_OVERRIDES = {
+            # System base name -> desired y-label (or None / "" to hide)
+            "ammonia borane_tetramethylammonium borohydride": meta["ylabel"],
+            "ammonia borane_tetraethylammonium borohydride": "",  # No y-axis label
+            "ammonia borane_tetrapropylammonium borohydride": "",     # No y-axis label
+            "ammonia borane_tetrabutylammonium borohydride": "",
+            # "ammonia borane_tetrapropylammonium borohydride": "Custom SLE Temp [K]", # Example custom label
+        }
+        ylabel_to_use = Y_LABEL_OVERRIDES.get(system_base_name, DEFAULT_Y_LABEL)
+    
+        # 4. Plotting
+        if ylabel_to_use:
+            fig, ax = plt.subplots(figsize=(3, 3), dpi=120)
+        else:
+            fig, ax = plt.subplots(figsize=(2.6, 3), dpi=120)
 
         # Plot MC Mean & Uncertainty Spread
-        ax.plot(x_pred, y_mean, label="Monte Carlo Mean", color="#1f77b4", linewidth=2)
+        ax.plot(x_pred, y_mean, label="MC $\mu$", color="#8E6F3E", linewidth=2)
         ax.fill_between(
             x_pred,
             y_lower,
             y_upper,
-            color="#1f77b4",
+            color="#DDB945",
             alpha=0.3,
-            label="Monte Carlo Spread ($\pm 1\sigma$)",
+            label="MC 2$\sigma$",
         )
 
         # Conditionally plot experimental data points (if present in Excel for this metric)
@@ -152,20 +176,31 @@ for system_base_name, file_paths in system_groups.items():
                 ax.scatter(
                     x_exp,
                     y_exp,
-                    color="#d62728",
-                    edgecolor="black",
+                    color="#000000",
+                    edgecolor="none",
                     s=50,
                     zorder=5,
-                    label="Experimental Data",
+                    label="Lit.",
                 )
 
+        if ylabel_to_use:
+            ax.set_ylabel(ylabel_to_use, fontsize=11)
+        else:
+            ax.set_ylabel("")
+
+        # Fetch symbol from matrix (defaults to original full name if not in matrix)
+        comp1_symbol = CHEMICAL_SYMBOLS.get(comp1.lower(), comp1)
+        comp2_symbol = CHEMICAL_SYMBOLS.get(comp2.lower(), comp2)
+
         # Formatting
-        ax.set_xlabel(f"Mole Fraction {comp1} ($x_1$)", fontsize=11)
-        ax.set_ylabel(meta["ylabel"], fontsize=11)
-        ax.set_title(f"CEA Performance ({target_name}): {comp1} + {comp2}", fontsize=12, fontweight="bold")
+        ax.set_title(f"{comp1_symbol} / {comp2_symbol}", fontsize=12, fontweight="bold")
+        # ax.set_xlabel(f"Mole Fraction EDA [-]", fontsize=11)
+        ax.set_xlabel(f"Mole Fraction {comp1_symbol} [-]", fontsize=11)
+        # ax.set_ylabel(meta["ylabel"], fontsize=11)
         ax.set_xlim(0, 1)
+        # ax.set_ylim(220, 300)
         ax.grid(True, linestyle="--", alpha=0.5)
-        ax.legend(frameon=True, loc="best")
+        ax.legend(frameon=True, loc="upper left")
 
         fig.tight_layout()
 
