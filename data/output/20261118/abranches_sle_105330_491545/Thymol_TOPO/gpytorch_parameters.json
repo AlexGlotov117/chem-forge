@@ -1,0 +1,26 @@
+[
+  {
+    "rq_variance": 9060.318393786056,
+    "lengthscale": 67.45311716112153,
+    "rq_alpha": 10735.637970380687,
+    "white_variance": 0.0,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -570.4272219718131,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 1,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  },
+  {
+    "rq_variance": 2479.3026136217877,
+    "lengthscale": 73.7625507645927,
+    "rq_alpha": 1714.1952503599873,
+    "white_variance": 6.444593091558156e-55,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -572.192111556299,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  }
+]

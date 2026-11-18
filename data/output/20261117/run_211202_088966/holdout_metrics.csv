@@ -1,0 +1,15 @@
+Evaluation Split,Mixture Name,Component Index (zero-based),N,MAE gamma,RMSE gamma
+held_out_system,ALL_HELD_OUT,0,11,0.27563340375490986,0.33384544425953583
+held_out_system,potassium chloride + lithium chloride,0,4,0.08284695048001425,0.10008215968545839
+held_out_system,tetramethylammonium chloride + tetrabutylammonium chloride,0,7,0.3857970913405645,0.4116022408019132
+held_out_system,ALL_HELD_OUT,1,10,0.3847896769621573,0.7429193202254947
+held_out_system,potassium chloride + lithium chloride,1,8,0.07832207174222641,0.09083108525244032
+held_out_system,tetramethylammonium chloride + tetrabutylammonium chloride,1,2,1.6106600978418808,1.6512554125964314
+training,ALL,0,18,0.000890546058196375,0.0013729707243611896
+training,tetramethylammonium chloride + tetraethylammonium chloride,0,6,0.0010169958007766138,0.0015144763911155792
+training,tetramethylammonium chloride + tetrapropylammonium bromide,0,6,0.0008993911916122718,0.0014386992063808932
+training,tetramethylammonium chloride + tetrapropylammonium chloride,0,6,0.0007552511822002395,0.0011365085499771598
+training,ALL,1,14,0.0011440413834885174,0.002427397133488003
+training,tetramethylammonium chloride + tetraethylammonium chloride,1,5,0.0003832221211815867,0.000498713276212314
+training,tetramethylammonium chloride + tetrapropylammonium bromide,1,4,0.0003574932321850077,0.0004390810905129273
+training,tetramethylammonium chloride + tetrapropylammonium chloride,1,5,0.0025340991668382556,0.00401190359644358

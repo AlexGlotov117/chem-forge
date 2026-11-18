@@ -1,0 +1,30 @@
+[
+  {
+    ".kernel.kernels[0].variance": 1.9411640379514055e-13,
+    ".kernel.kernels[0].lengthscales": 9.955025095924924,
+    ".kernel.kernels[0].alpha": 2.719109704074065,
+    ".kernel.kernels[1].variance": 1.8310447107167457e-21,
+    ".likelihood.variance": 1.0000001776179104e-06
+  },
+  {
+    ".kernel.kernels[0].variance": 1857.6263646890022,
+    ".kernel.kernels[0].lengthscales": 66.74928917742662,
+    ".kernel.kernels[0].alpha": 1061.3231562061346,
+    ".kernel.kernels[1].variance": 2.0612394388869627e-104,
+    ".likelihood.variance": 1e-06
+  },
+  {
+    ".kernel.kernels[0].variance": 0.001223323013894677,
+    ".kernel.kernels[0].lengthscales": 4.3910449536026865,
+    ".kernel.kernels[0].alpha": 7146.489718539106,
+    ".kernel.kernels[1].variance": 0.0,
+    ".likelihood.variance": 1e-06
+  },
+  {
+    ".kernel.kernels[0].variance": 1998.9921824718358,
+    ".kernel.kernels[0].lengthscales": 70.62476175936128,
+    ".kernel.kernels[0].alpha": 1142.4169272547558,
+    ".kernel.kernels[1].variance": 1.156077384961532e-119,
+    ".likelihood.variance": 1e-06
+  }
+]

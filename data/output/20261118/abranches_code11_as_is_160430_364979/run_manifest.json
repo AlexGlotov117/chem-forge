@@ -1,0 +1,44 @@
+{
+  "upstream_url": "https://github.com/MaginnGroup/ACAL",
+  "commit": "cbb5a5fc9a8eb1c0bb6d1620959aaf12138acad7",
+  "source_sha256": "14437e65f384ff275d30f03af6f701a5941c4119c01f169ee70e87a757642f16",
+  "execution": "Exact source body with explicit AL setting override(s); only plt.show was redirected to save figures.",
+  "components_from_source": [
+    "Thymol",
+    "TOPO"
+  ],
+  "max_iterations_in_source": 10,
+  "acquisition_threshold_percent_in_source": 5.0,
+  "effective_max_iterations": 4,
+  "effective_acquisition_threshold_percent": 0.0,
+  "acquisition_threshold_override_percent": 0.0,
+  "max_iterations_override": 4,
+  "gp_config_from_source": {
+    "kernel": "RQ",
+    "useWhiteKernel": true,
+    "doLogY": true,
+    "indepDim": false,
+    "trainLikelihood": true
+  },
+  "selected_points": 4,
+  "selected_compositions": [
+    0.4,
+    0.8,
+    0.9,
+    0.7
+  ],
+  "mean_acquisition_values_percent": [
+    0.3208884638474191,
+    4.40975657074124,
+    0.2611640033135232,
+    0.3978353662631367
+  ],
+  "source_plot_count": 4,
+  "versions": {
+    "gpflow": "2.5.2",
+    "tensorflow": "2.10.1",
+    "scipy": "1.9.3",
+    "numpy": "1.23.5",
+    "pandas": "1.5.3"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "model": "ActivityCoefficientGP",
+  "target": "ln(gamma), inferred from literature SLE",
+  "temperature_unit": "K",
+  "composition_basis": "mole fraction",
+  "component_order": "ordered component columns in mixture_literature.xlsx",
+  "branch_assignment_rule": "component with larger mole fraction; ties assigned to component 1",
+  "num_epochs": 1000,
+  "learning_rate": 0.01,
+  "training_rows": 32,
+  "endpoint_anchor_rows": 30,
+  "endpoint_temperatures_per_component_per_training_mixture": 5,
+  "training_mixtures": [
+    "tetramethylammonium chloride + tetraethylammonium chloride",
+    "tetramethylammonium chloride + tetrapropylammonium bromide",
+    "tetramethylammonium chloride + tetrapropylammonium chloride"
+  ],
+  "held_out_mixtures": [
+    "potassium chloride + lithium chloride",
+    "tetramethylammonium chloride + tetrabutylammonium chloride"
+  ],
+  "excluded_rows": 10,
+  "timestamp": "2026-11-17T21:06:20.391530-05:00",
+  "uncertainty_note": "GP predictive variance; inferred-target uncertainty is retained in source CSV but not yet used as heteroscedastic GP noise."
+}

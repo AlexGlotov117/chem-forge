@@ -1,0 +1,212 @@
+{
+  "upstream_url": "https://github.com/MaginnGroup/ACAL",
+  "commit": "e8c43bac3fadf1defa1253b5013c19576a61a1d9",
+  "revision": "e8c43ba",
+  "source_sha256": {
+    "Code/11_AL_Binary_SLE_Experimental_2022.py": "14437e65f384ff275d30f03af6f701a5941c4119c01f169ee70e87a757642f16",
+    "Code/11_AL_Binary_SLE_Experimental.py": "995b79101bac0c10eeeaee788598b849a4c095846ab61d474175dfc3813c38e0",
+    "Code/lib/mlAux.py": "ca8b8f09a6c2862aee868e129fc2e63d5b59872ae962f40f588f047a721c9b98",
+    "Code/lib/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Code/lib/thermoAux.py": "e1a36ae53a117242b46af3d51886591822d19429fa9b295057ed6e51ca327eaa"
+  },
+  "timestamp": "2026-11-18T14:40:15.746980-05:00",
+  "numpy_tensorflow_seed": 42,
+  "package_versions": {
+    "gpflow": "2.9.2",
+    "tensorflow": "2.15.1",
+    "tensorflow-probability": "0.23.0",
+    "torch": "2.10.0",
+    "gpytorch": "1.15.2",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.9"
+  },
+  "execution_overrides": [
+    "select each upstream built-in system",
+    "suppress interactive plots and progress bars",
+    "record GP fits",
+    "tf.function compilation of original posterior.predict_f"
+  ],
+  "status": "complete",
+  "systems": [
+    {
+      "components": [
+        "ChCl",
+        "Urea"
+      ],
+      "gp_config": {
+        "kernel": "RQ",
+        "useWhiteKernel": true,
+        "doLogY": true,
+        "indepDim": false,
+        "trainLikelihood": true
+      },
+      "max_iterations": 10,
+      "acquisition_threshold_percent": 5,
+      "source_acquisition_threshold_percent": 5,
+      "acquisition_override": "Original e8c43ba threshold and maxIter retained.",
+      "selected_points": 2,
+      "pure_properties": [
+        [
+          "ChCl",
+          597.0,
+          4300.0,
+          0.0,
+          0
+        ],
+        [
+          "Urea",
+          407.2,
+          14600.0,
+          0.0,
+          0
+        ]
+      ],
+      "scaler_min": [
+        0.0,
+        244.8962909635676
+      ],
+      "scaler_max": [
+        1.0,
+        597.0
+      ],
+      "nrtl_optimizer_success": true,
+      "nrtl_objective": 2.896831350325443e-24,
+      "nrtl_optimizer_message": "Optimization terminated successfully.",
+      "nrtl_function": "reference/ACAL/Code/lib/thermoAux.py:NRTL_Binary_fit and NRTL_Binary_getGamma",
+      "nrtl_fit_data_points_per_component": [
+        1,
+        1
+      ],
+      "nrtl_fit_observations": "nrtl_fit_data.csv lists the exact selected gamma observations passed to the upstream NRTL optimizer; current built-in systems provide very few observations for its seven fitted parameters.",
+      "max_GPflow_GPyTorch_temperature_difference_K": 9.529697308607865e-05,
+      "comparison_design": "GPyTorch uses the final original GPflow AL training arrays and scaler; no independent acquisition or holdout tuning.",
+      "uncertainty": "No experimental uncertainties supplied upstream; curves are point predictions.",
+      "versions": {
+        "gpflow": "2.9.2",
+        "tensorflow": "2.15.1",
+        "torch": "2.10.0"
+      }
+    },
+    {
+      "components": [
+        "Thymol",
+        "Menthol"
+      ],
+      "gp_config": {
+        "kernel": "RQ",
+        "useWhiteKernel": true,
+        "doLogY": true,
+        "indepDim": false,
+        "trainLikelihood": true
+      },
+      "max_iterations": 3,
+      "acquisition_threshold_percent": -1.0,
+      "source_acquisition_threshold_percent": 5.0,
+      "acquisition_override": "fixed three AL points by setting maxIter=3 and disabling the 5% early-stop threshold.",
+      "selected_points": 3,
+      "pure_properties": [
+        [
+          "Thymol",
+          323.59,
+          19650.0,
+          0.0,
+          0
+        ],
+        [
+          "Menthol",
+          315.7,
+          12890.0,
+          0.0,
+          0
+        ]
+      ],
+      "scaler_min": [
+        0.0,
+        251.0397783712779
+      ],
+      "scaler_max": [
+        1.0,
+        323.59
+      ],
+      "nrtl_optimizer_success": true,
+      "nrtl_objective": 1.7646446960639898e-20,
+      "nrtl_optimizer_message": "Optimization terminated successfully.",
+      "nrtl_function": "reference/ACAL/Code/lib/thermoAux.py:NRTL_Binary_fit and NRTL_Binary_getGamma",
+      "nrtl_fit_data_points_per_component": [
+        2,
+        1
+      ],
+      "nrtl_fit_observations": "nrtl_fit_data.csv lists the exact selected gamma observations passed to the upstream NRTL optimizer; current built-in systems provide very few observations for its seven fitted parameters.",
+      "max_GPflow_GPyTorch_temperature_difference_K": 0.0004161709143772896,
+      "comparison_design": "GPyTorch uses the final original GPflow AL training arrays and scaler; no independent acquisition or holdout tuning.",
+      "uncertainty": "No experimental uncertainties supplied upstream; curves are point predictions.",
+      "versions": {
+        "gpflow": "2.9.2",
+        "tensorflow": "2.15.1",
+        "torch": "2.10.0"
+      }
+    },
+    {
+      "components": [
+        "Thymol",
+        "TOPO"
+      ],
+      "gp_config": {
+        "kernel": "RQ",
+        "useWhiteKernel": true,
+        "doLogY": true,
+        "indepDim": false,
+        "trainLikelihood": true
+      },
+      "max_iterations": 3,
+      "acquisition_threshold_percent": -1.0,
+      "source_acquisition_threshold_percent": 5.0,
+      "acquisition_override": "fixed three AL points by setting maxIter=3 and disabling the 5% early-stop threshold.",
+      "selected_points": 3,
+      "pure_properties": [
+        [
+          "Thymol",
+          323.59,
+          19650.0,
+          0.0,
+          0
+        ],
+        [
+          "TOPO",
+          325.9,
+          58020.0,
+          0.0,
+          0
+        ]
+      ],
+      "scaler_min": [
+        0.0,
+        286.8931199852824
+      ],
+      "scaler_max": [
+        1.0,
+        325.9
+      ],
+      "nrtl_optimizer_success": true,
+      "nrtl_objective": 3.978922133368389e-19,
+      "nrtl_optimizer_message": "Optimization terminated successfully.",
+      "nrtl_function": "reference/ACAL/Code/lib/thermoAux.py:NRTL_Binary_fit and NRTL_Binary_getGamma",
+      "nrtl_fit_data_points_per_component": [
+        2,
+        1
+      ],
+      "nrtl_fit_observations": "nrtl_fit_data.csv lists the exact selected gamma observations passed to the upstream NRTL optimizer; current built-in systems provide very few observations for its seven fitted parameters.",
+      "max_GPflow_GPyTorch_temperature_difference_K": 0.004634223505263435,
+      "comparison_design": "GPyTorch uses the final original GPflow AL training arrays and scaler; no independent acquisition or holdout tuning.",
+      "uncertainty": "No experimental uncertainties supplied upstream; curves are point predictions.",
+      "versions": {
+        "gpflow": "2.9.2",
+        "tensorflow": "2.15.1",
+        "torch": "2.10.0"
+      }
+    }
+  ]
+}

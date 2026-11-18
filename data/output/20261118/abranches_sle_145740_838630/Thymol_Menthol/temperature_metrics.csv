@@ -1,0 +1,7 @@
+model,subset,n,RMSE_K
+Abranches_GPflow_T_K,all_interior_diagnostic,9,5.080141133379353
+Abranches_GPflow_T_K,unselected_AL_pool_diagnostic,6,6.22187659186097
+Our_GPyTorch_T_K,all_interior_diagnostic,9,5.081962003864909
+Our_GPyTorch_T_K,unselected_AL_pool_diagnostic,6,6.224106693460071
+NRTL_T_K,all_interior_diagnostic,9,8.026357244376866
+NRTL_T_K,unselected_AL_pool_diagnostic,6,9.830238991816438

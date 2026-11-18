@@ -1,0 +1,49 @@
+{
+  "components": [
+    "ChCl",
+    "Urea"
+  ],
+  "gp_config": {
+    "kernel": "RQ",
+    "useWhiteKernel": true,
+    "doLogY": true,
+    "indepDim": false,
+    "trainLikelihood": true
+  },
+  "max_iterations": 10,
+  "acquisition_threshold_percent": 5,
+  "selected_points": 2,
+  "pure_properties": [
+    [
+      "ChCl",
+      597.0,
+      4300.0,
+      0.0,
+      0
+    ],
+    [
+      "Urea",
+      407.2,
+      14600.0,
+      0.0,
+      0
+    ]
+  ],
+  "scaler_min": [
+    0.0,
+    298.1351852415446
+  ],
+  "scaler_max": [
+    1.0,
+    597.0
+  ],
+  "nrtl_optimizer_success": true,
+  "max_GPflow_GPyTorch_temperature_difference_K": 0.00017487888965206366,
+  "comparison_design": "GPyTorch uses the final original GPflow AL training arrays and scaler; no independent acquisition or holdout tuning.",
+  "uncertainty": "No experimental uncertainties supplied upstream; curves are point predictions.",
+  "versions": {
+    "gpflow": "2.9.2",
+    "tensorflow": "2.15.1",
+    "torch": "2.10.0"
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "rq_variance": 651.6564018687461,
+    "lengthscale": 66.87412290868369,
+    "rq_alpha": 705.5249098853253,
+    "white_variance": 3.693315262206419e-21,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "negative_log_marginal_likelihood": -575.8664275448567
+  },
+  {
+    "rq_variance": 1794.475333435427,
+    "lengthscale": 63.39563568282971,
+    "rq_alpha": 1231.5166020620109,
+    "white_variance": 1.6999689653550693e-47,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": false,
+    "optimizer_message": "ABNORMAL: ",
+    "negative_log_marginal_likelihood": -572.187391630011
+  }
+]

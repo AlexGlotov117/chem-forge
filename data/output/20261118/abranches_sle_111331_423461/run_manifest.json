@@ -1,0 +1,35 @@
+{
+  "upstream_url": "https://github.com/MaginnGroup/ACAL",
+  "commit": "cbb5a5fc9a8eb1c0bb6d1620959aaf12138acad7",
+  "revision": "paper",
+  "source_sha256": {
+    "Code/11_AL_Binary_SLE_Experimental_2022.py": "14437e65f384ff275d30f03af6f701a5941c4119c01f169ee70e87a757642f16",
+    "Code/11_AL_Binary_SLE_Experimental.py": "995b79101bac0c10eeeaee788598b849a4c095846ab61d474175dfc3813c38e0",
+    "Code/lib/mlAux.py": "ca8b8f09a6c2862aee868e129fc2e63d5b59872ae962f40f588f047a721c9b98",
+    "Code/lib/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Code/lib/thermoAux.py": "e1a36ae53a117242b46af3d51886591822d19429fa9b295057ed6e51ca327eaa"
+  },
+  "timestamp": "2026-11-18T11:13:31.423461-05:00",
+  "numpy_tensorflow_seed": 42,
+  "package_versions": {
+    "gpflow": "2.9.2",
+    "tensorflow": "2.15.1",
+    "tensorflow-probability": "0.23.0",
+    "torch": "2.10.0",
+    "gpytorch": "1.15.2",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.9"
+  },
+  "execution_overrides": [
+    "select each upstream built-in system",
+    "suppress interactive plots and progress bars",
+    "record GP fits",
+    "tf.function compilation of original posterior.predict_f"
+  ],
+  "status": "failed",
+  "systems": [],
+  "error": "TypeError('run_system.<locals>.<lambda>() takes 3 positional arguments but 4 were given')"
+}

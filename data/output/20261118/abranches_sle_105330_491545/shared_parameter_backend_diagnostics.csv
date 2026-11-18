@@ -1,0 +1,7 @@
+system,component,max_abs_training_kernel_difference,max_abs_ln_gamma_mean_difference,max_abs_ln_gamma_variance_difference,shared_parameters_from,shared_white_variance,shared_likelihood_variance
+ChCl/Urea,1,0.0,3.6914915568786455e-14,2.0633011087439063e-15,saved independent GPyTorch fit; no refitting,1e-30,1.000001e-06
+ChCl/Urea,2,0.0,3.601297038358098e-11,2.686885425522839e-11,saved independent GPyTorch fit; no refitting,1e-30,1.000001e-06
+Thymol/Menthol,1,0.0,5.650369061527272e-12,3.4004309378042955e-12,saved independent GPyTorch fit; no refitting,4.449194499822305e-16,1.000001e-06
+Thymol/Menthol,2,4.440892098500626e-16,1.5942802633617248e-13,8.040183102631104e-14,saved independent GPyTorch fit; no refitting,1e-30,1.000001e-06
+Thymol/TOPO,1,0.0,8.206657575726695e-11,3.0147097665467193e-10,saved independent GPyTorch fit; no refitting,1e-30,1.000001e-06
+Thymol/TOPO,2,0.0,1.538502658604557e-11,1.3276754261964951e-11,saved independent GPyTorch fit; no refitting,1e-30,1.000001e-06

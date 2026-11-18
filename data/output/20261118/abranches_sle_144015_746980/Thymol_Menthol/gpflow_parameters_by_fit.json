@@ -1,0 +1,44 @@
+[
+  {
+    ".kernel.kernels[0].variance": 1.9411640377252793e-13,
+    ".kernel.kernels[0].lengthscales": 9.955025100132602,
+    ".kernel.kernels[0].alpha": 2.7191097059022122,
+    ".kernel.kernels[1].variance": 1.8310447088198488e-21,
+    ".likelihood.variance": 1.0000001776179104e-06
+  },
+  {
+    ".kernel.kernels[0].variance": 522.2399464096925,
+    ".kernel.kernels[0].lengthscales": 64.72069704240569,
+    ".kernel.kernels[0].alpha": 470.914230479131,
+    ".kernel.kernels[1].variance": 1.7364562845200592e-28,
+    ".likelihood.variance": 1e-06
+  },
+  {
+    ".kernel.kernels[0].variance": 1948.9065616923826,
+    ".kernel.kernels[0].lengthscales": 71.87187636371333,
+    ".kernel.kernels[0].alpha": 944.9188420800205,
+    ".kernel.kernels[1].variance": 2.1055843083496142e-156,
+    ".likelihood.variance": 1e-06
+  },
+  {
+    ".kernel.kernels[0].variance": 412.09742238522176,
+    ".kernel.kernels[0].lengthscales": 57.72581523399962,
+    ".kernel.kernels[0].alpha": 394.76998265946054,
+    ".kernel.kernels[1].variance": 7.817265992172495e-13,
+    ".likelihood.variance": 1.0000000000000078e-06
+  },
+  {
+    ".kernel.kernels[0].variance": 13.637516723780854,
+    ".kernel.kernels[0].lengthscales": 4.7183603390561455,
+    ".kernel.kernels[0].alpha": 6161.685894843448,
+    ".kernel.kernels[1].variance": 0.0,
+    ".likelihood.variance": 1e-06
+  },
+  {
+    ".kernel.kernels[0].variance": 407.6394830176795,
+    ".kernel.kernels[0].lengthscales": 57.371094915775714,
+    ".kernel.kernels[0].alpha": 388.693304158463,
+    ".kernel.kernels[1].variance": 2.0103842077806762e-14,
+    ".likelihood.variance": 1.0000000000113773e-06
+  }
+]

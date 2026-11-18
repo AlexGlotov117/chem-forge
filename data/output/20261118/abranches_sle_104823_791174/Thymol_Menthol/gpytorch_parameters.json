@@ -1,0 +1,22 @@
+[
+  {
+    "rq_variance": 1998.8121663597467,
+    "lengthscale": 72.70553428089592,
+    "rq_alpha": 1314.7008920874875,
+    "white_variance": 1.13579190748919e-116,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -572.8438842067584
+  },
+  {
+    "rq_variance": 528.072033986956,
+    "lengthscale": 65.05688279469406,
+    "rq_alpha": 515.8736231225766,
+    "white_variance": 1.0704152307143444e-13,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -575.074532874081
+  }
+]

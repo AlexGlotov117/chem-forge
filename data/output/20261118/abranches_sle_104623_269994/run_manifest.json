@@ -1,0 +1,20 @@
+{
+  "upstream_url": "https://github.com/MaginnGroup/ACAL",
+  "commit": "339eef3b5b052f31a7d4991963202138c3694c83",
+  "source_sha256": {
+    "Code/11_AL_Binary_SLE_Experimental.py": "995b79101bac0c10eeeaee788598b849a4c095846ab61d474175dfc3813c38e0",
+    "Code/lib/mlAux.py": "ca8b8f09a6c2862aee868e129fc2e63d5b59872ae962f40f588f047a721c9b98",
+    "Code/lib/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Code/lib/thermoAux.py": "e1a36ae53a117242b46af3d51886591822d19429fa9b295057ed6e51ca327eaa"
+  },
+  "timestamp": "2026-11-18T10:46:23.269994-05:00",
+  "numpy_tensorflow_seed": 42,
+  "execution_overrides": [
+    "select each upstream built-in system",
+    "suppress interactive plots and progress bars",
+    "record GP fits"
+  ],
+  "status": "failed",
+  "systems": [],
+  "error": "ModuleNotFoundError(\"No module named 'pkg_resources'\")"
+}
