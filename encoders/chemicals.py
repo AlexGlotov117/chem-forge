@@ -63,17 +63,140 @@ def hybrid_physicochemical_encoder(smiles_str):
     # Concatenate bit vector + continuous physical vector
     return np.concatenate([fp_arr, phys_descriptors])
 
+
+class MixtureEncoder:
+    """Encode temperature, ordered mole fractions, and component SMILES.
+
+    A single ordered component list defines a mixture system. The component
+    order in ``smiles_list`` must match the columns in the composition matrix
+    and the activity-coefficient targets.
+    """
+
+    def __init__(self, output_dir="data/output/activity_coefficient_feature_selection",
+                 max_features=30):
+        self.num_components_ = None
+        self.output_dir = output_dir
+        self.max_features = max_features
+        self.molecular_encoder_ = None
+
+    @staticmethod
+    def _canonicalize_rows(smiles_list):
+        from rdkit import Chem
+
+        if isinstance(smiles_list, np.ndarray):
+            smiles_list = smiles_list.tolist()
+        if not smiles_list:
+            raise ValueError("smiles_list must contain at least one component.")
+        if isinstance(smiles_list[0], str):
+            rows = [list(smiles_list)]
+            is_shared_system = True
+        else:
+            rows = [list(row) for row in smiles_list]
+            is_shared_system = False
+        n_components = len(rows[0])
+        if n_components == 0 or any(len(row) != n_components for row in rows):
+            raise ValueError("Every mixture must have the same nonzero component count.")
+
+        canonical_rows = []
+        for row in rows:
+            canonical_row = []
+            for smiles in row:
+                mol = Chem.MolFromSmiles(smiles)
+                if mol is None:
+                    raise ValueError(f"Invalid SMILES string: {smiles!r}")
+                canonical_row.append(Chem.MolToSmiles(mol, canonical=True))
+            canonical_rows.append(canonical_row)
+        return canonical_rows, is_shared_system
+
+    def fit(self, smiles_list, activity_coefficients=None):
+        rows, _ = self._canonicalize_rows(smiles_list)
+        self.num_components_ = len(rows[0])
+        if activity_coefficients is not None:
+            gamma = np.asarray(activity_coefficients, dtype=float)
+            if gamma.ndim == 1:
+                gamma = gamma.reshape(1, -1)
+            if len(rows) == 1 and gamma.shape[0] > 1:
+                rows = rows * gamma.shape[0]
+            if gamma.shape != (len(rows), self.num_components_):
+                raise ValueError("activity_coefficients must match the SMILES rows and component count.")
+            log_gamma = np.full_like(gamma, np.nan)
+            valid = np.isfinite(gamma) & (gamma > 0)
+            log_gamma[valid] = np.log(gamma[valid])
+            smiles_flat = [smiles for row in rows for smiles in row]
+            targets_flat = log_gamma.reshape(-1, 1)
+            valid_rows = np.isfinite(targets_flat[:, 0])
+            if valid_rows.sum() < 2:
+                raise ValueError("At least two inferred activity coefficients are required for supervised feature selection.")
+            from encoders.chemicals import MolecularEncoder
+            self.molecular_encoder_ = MolecularEncoder(output_dir=self.output_dir)
+            self.molecular_encoder_.fit_transform_features(
+                [smiles for smiles, keep in zip(smiles_flat, valid_rows) if keep],
+                targets_flat[valid_rows],
+                target_names=["ln_gamma"],
+                max_features=self.max_features,
+                show_plots=False,
+            )
+        return self
+
+    def transform(self, smiles_list, compositions, temperatures):
+        if self.num_components_ is None:
+            raise RuntimeError("Call fit(smiles_list) before transform().")
+
+        smiles_rows, is_shared_system = self._canonicalize_rows(smiles_list)
+        if any(len(row) != self.num_components_ for row in smiles_rows):
+            raise ValueError(
+                f"Expected {self.num_components_} ordered component SMILES per mixture."
+            )
+
+        x = np.asarray(compositions, dtype=float)
+        if x.ndim == 1:
+            x = x.reshape(1, -1)
+        n_components = self.num_components_
+        if x.ndim != 2 or x.shape[1] != n_components:
+            raise ValueError(
+                f"compositions must have shape (n_samples, {n_components})."
+            )
+        if not np.all(np.isfinite(x)) or np.any(x < 0) or np.any(x > 1):
+            raise ValueError("Mole fractions must be finite values in [0, 1].")
+        if not np.allclose(x.sum(axis=1), 1.0, rtol=1e-5, atol=1e-8):
+            raise ValueError("Each composition row must sum to 1.0.")
+
+        t = np.asarray(temperatures, dtype=float)
+        if t.ndim == 0:
+            t = np.full(x.shape[0], float(t))
+        t = t.reshape(-1)
+        if t.shape[0] != x.shape[0] or not np.all(np.isfinite(t)) or np.any(t <= 0):
+            raise ValueError("temperatures must be positive Kelvin values, one per row.")
+
+        if is_shared_system:
+            smiles_rows = smiles_rows * x.shape[0]
+        elif len(smiles_rows) != x.shape[0]:
+            raise ValueError("Per-row SMILES rows must match the composition row count.")
+        if self.molecular_encoder_ is not None:
+            smiles_flat = [smiles for row in smiles_rows for smiles in row]
+            encoded = self.molecular_encoder_.transform_features(smiles_flat).to_numpy()
+            chemistry = encoded.reshape(x.shape[0], -1)
+        else:
+            chemistry = np.asarray([
+                np.concatenate([hybrid_physicochemical_encoder(smiles) for smiles in row])
+                for row in smiles_rows
+            ])
+        return np.column_stack((t, x, chemistry))
+
+    def fit_transform(self, smiles_list, compositions, temperatures,
+                      activity_coefficients=None):
+        self.fit(smiles_list, activity_coefficients=activity_coefficients)
+        return self.transform(smiles_list, compositions, temperatures)
+
 ## NEWER VERSION OF FEATURIZATION
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
-import seaborn as sns
 from rdkit import Chem
 from rdkit.Chem import Descriptors, Fragments, rdFingerprintGenerator, Descriptors3D, AllChem
 from sklearn.feature_selection import VarianceThreshold
 from sklearn.linear_model import LassoCV
 from sklearn.preprocessing import StandardScaler
-from thermo.group_contribution.joback import Joback
 from sklearn.feature_selection import mutual_info_regression
 
 MONOATOMIC_ION_PROPERTIES = {
@@ -490,14 +613,24 @@ class MolecularEncoder:
 
     def featurize(self, smiles_list):
         """Converts SMILES strings to raw feature DataFrame."""
-        rows = [featurize_single_compound_to_dict(s) for s in smiles_list]
-        return pd.DataFrame(rows)
+        # Mixture datasets repeat components across composition and
+        # temperature rows. Compute expensive descriptors once per distinct
+        # SMILES, then restore the row order so feature selection still sees
+        # every observation and target.
+        unique_smiles = list(dict.fromkeys(smiles_list))
+        unique_features = {
+            smiles: featurize_single_compound_to_dict(smiles)
+            for smiles in unique_smiles
+        }
+        return pd.DataFrame([unique_features[smiles] for smiles in smiles_list])
 
     def compute_joback_priors(self, smiles_list, num_tasks=3):
         """
         Computes physical Joback priors [T_m, dH_fus, dH_f] directly from SMILES.
         Returns array of shape (N, 3).
         """
+        from thermo.group_contribution.joback import Joback
+
         n = len(smiles_list)
         preds = np.full((n, num_tasks), np.nan)
         
@@ -562,6 +695,8 @@ class MolecularEncoder:
 
         # Plot Tier 1
         if show_plots:
+            import seaborn as sns
+
             fig, axes = plt.subplots(1, 2, figsize=(15, 5))
             counts = {'Raw Input': n_initial, 'Post Variance': n_after_var, 'Post Collinearity': n_t1}
             bars = axes[0].bar(counts.keys(), counts.values(), color=sns.color_palette("Blues_r", 3), edgecolor='black')
@@ -643,6 +778,8 @@ class MolecularEncoder:
 
         # Plot Tier 2 (Updated for Mutual Information)
         if show_plots:
+            import seaborn as sns
+
             fig, ax = plt.subplots(figsize=(10, max(6, len(self.selected_features) * 0.35)))
             
             # Prepare DataFrame using the top 30 features (or available features)

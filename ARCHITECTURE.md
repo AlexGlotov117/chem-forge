@@ -6,6 +6,10 @@ The software will turn literature and experimental information into traceable th
 
 Keep a narrow, end-to-end TBABH/AB path working before generalizing to every instrument, compound, and phase phenomenon. Add capability through replaceable modules, not by expanding one script.
 
+## Repository role and paper release
+
+This directory is the master research repository. It may contain the legacy framework, reusable code, exploratory scripts, and broader datasets that inform the project. The paper release will be a deliberately selected subset with a clear entry point and only the scripts, configurations, dependencies, and data needed to reproduce the reported results. Keep that workflow identifiable and self-contained here, while retaining provenance back to source data and model versions. Do not make paper reproducibility depend on implicit imports, machine-specific paths, untracked files, or unrelated legacy files. Reuse legacy components selectively after checking their assumptions and data contracts.
+
 ## Data flow
 
 ```mermaid
@@ -80,12 +84,24 @@ Do not force glass-transition or decomposition data into an equilibrium liquidus
 
 ### 6. GP model interface
 
+The immediate foundation is the experimental SLE reference workflow in
+`data_processing/run_abranches_sle_reference.py`. It executes the pinned upstream
+ACAL `11_AL_Binary_SLE_Experimental.py` with its original GPflow implementation,
+data, active-learning selections, NRTL fit, and phase-equilibrium solver.
+`models/abranches_sle_torch.py` fits the same final observations and virtual
+endpoints in GPyTorch using composition and temperature only. The comparison
+plots liquidus temperature against composition for the three upstream systems.
+Establish this backend reproduction before adding chemical descriptors.
+Source provenance and execution details are in `reference/ACAL/README.md`.
+
 Provide a shared interface for fitting, predicting means and uncertainty, and serializing model configuration/results. Implement model variants separately:
 
 1. Composition/temperature-only GP baseline, analogous to the existing Abranches-style workflow.
 2. Chemistry-conditioned GP with composition, temperature, and descriptors for both mixture components; later versions may add pair-specific descriptors.
 
 The MVP comparison uses the same TBABH/AB training observations and held-out compositions for both models. The chemistry-conditioned GP may additionally train on eligible literature SLE systems, including the tetraalkylammonium-halide and KCl/LiCl datasets. Report which data informed each model. Do not treat all literature points as equally certain.
+
+For binary activity-coefficient GPs, the pure-component limits provide known boundary conditions: the activity coefficient of the present pure component is one at composition one, across the modeled temperature range. These may be added as explicit training anchors at multiple temperatures, with provenance labels that distinguish them from literature observations. Do not add anchors for held-out chemical systems when evaluating chemical-system generalization unless that evaluation explicitly treats their pure-endpoint information as available.
 
 Longer-term upgrades may predict excess Gibbs energy and derive both activity coefficients under explicit thermodynamic consistency constraints. Keep that as a distinct model implementation rather than silently changing the MVP GP's target or interpretation.
 
@@ -111,7 +127,7 @@ Reports should distinguish measured, literature, inferred, and predicted quantit
 
 ## Suggested package boundaries
 
-Adapt these boundaries to the existing repository rather than creating duplicate code:
+Adapt these boundaries to the existing repository rather than creating duplicate code. In the current master repository, `models/` is the home for activity-coefficient predictors, `encoders/` for SMILES-to-descriptor representations, and `data_processing/` for DSC/TGA/MS raw-data conversion and processing. Keep these responsibilities modular even if supporting schemas, thermodynamics, curated observations, acquisition, or reporting remain in other existing locations. The publication subset can select the needed modules without requiring the full legacy framework.
 
 ```text
 src/

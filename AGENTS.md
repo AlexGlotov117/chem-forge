@@ -6,6 +6,8 @@ Develop a reproducible, thermodynamics-informed workflow for predicting phase be
 
 This is a research codebase. Preserve scientific traceability, uncertainty, and the distinction between measured results, literature values, model-derived quantities, and assumptions.
 
+Treat this directory as the master research repository. It may retain legacy code, exploratory scripts, reusable components, and broader datasets that support the work. The eventual paper release should be a deliberate, focused subset containing only the relevant scripts, configurations, dependencies, and data needed to reproduce the reported results. Keep the paper workflow identifiable and reproducible within the master repository so that subset can be assembled without relying on implicit local state or unrelated legacy files.
+
 ## Before changing code
 
 - Inspect the existing repository, instructions, data schemas, and relevant code before editing. Preserve working code and the user's established workflow.
@@ -35,7 +37,9 @@ This is a research codebase. Preserve scientific traceability, uncertainty, and 
 ## Implementation preferences
 
 - Prefer clear scientific Python code and explicit data contracts over a monolithic script. Follow the repository's existing language, style, and dependency choices if already established.
+- Use the existing top-level structure where it fits the Paper 01 workflow: activity-coefficient predictors belong under `models/`, SMILES-to-descriptor methods under `encoders/`, and DSC/TGA/MS raw-data conversion and processing under `data_processing/`. Reuse legacy code selectively; do not inherit its assumptions or contracts without checking them.
 - Separate instrument ingestion/processing, curated observations, property sources, thermodynamic calculations, model implementations, acquisition, and reporting.
+- Keep paper-relevant scripts and their configurations, data inputs, and dependencies explicit enough to extract into a publication release. Avoid making reproducibility depend on untracked files, machine-specific paths, or unrelated legacy workflows.
 - Treat measured/literature pure-component properties as the MVP source. Provide a replaceable interface so MTGPR predictions can be added later without rewriting phase-equilibrium code.
 - Make processing parameters and model settings explicit and versioned. Reports should show how raw signals became reported values and uncertainty.
 - Use plots and tables that expose data, assumptions, fit quality, uncertainty, and failure cases. Do not hide poor predictions or out-of-domain inputs.
