@@ -1,0 +1,11 @@
+system,component,Source Row,data_role,x_i,T_experimental_K,gamma_inferred,gamma_Abranches_GPflow,gamma_GPyTorch
+tetramethylammonium chloride + tetraethylammonium chloride,1,36,heldout_AL_observation,0.5,475.7,1.0004939348693749,1.00135546380685,1.0013554879975022
+tetramethylammonium chloride + tetraethylammonium chloride,1,35,heldout_AL_observation,0.599,507.7,1.0081527521244278,1.006933517090197,1.0069334371079184
+tetramethylammonium chloride + tetraethylammonium chloride,1,34,heldout_evaluation_only,0.696,532.3,0.9874603698405234,1.007738397874942,1.007738122783117
+tetramethylammonium chloride + tetraethylammonium chloride,1,33,heldout_evaluation_only,0.801,563.1,0.9929115061153664,1.0045197079896038,1.0045192148032078
+tetramethylammonium chloride + tetraethylammonium chloride,1,32,heldout_evaluation_only,0.9,596.4,1.0174031815411195,1.001198093807855,1.0011977859356072
+tetramethylammonium chloride + tetraethylammonium chloride,1,31,heldout_evaluation_only,0.946,601.9,0.9892358019523144,1.0005363411160946,1.0005361818818646
+tetramethylammonium chloride + tetraethylammonium chloride,2,41,heldout_evaluation_only,0.932,520.9,0.984740158333311,0.9261409628392195,0.9261408330190238
+tetramethylammonium chloride + tetraethylammonium chloride,2,40,heldout_evaluation_only,0.889,512.9,0.9621105183751067,0.8822757343364843,0.8822756041902329
+tetramethylammonium chloride + tetraethylammonium chloride,2,39,heldout_evaluation_only,0.8,490.9,0.8703872407884663,0.797970841447747,0.7979708202339333
+tetramethylammonium chloride + tetraethylammonium chloride,2,38,heldout_AL_observation,0.7,459.0,0.712811831625897,0.7128202344874792,0.7128202393791788

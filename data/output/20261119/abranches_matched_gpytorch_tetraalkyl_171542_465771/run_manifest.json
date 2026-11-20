@@ -1,0 +1,18 @@
+{
+  "abranches_source": "reference/ACAL/cbb5a5f/Code/lib/mlAux.py buildGP/gpPredict",
+  "abranches_gp_config": {
+    "kernel": "RQ",
+    "useWhiteKernel": true,
+    "doLogY": true,
+    "indepDim": false,
+    "trainLikelihood": true
+  },
+  "training_data_source_run": "data/output/20261119/zero_uncertainty_independent_system_gps_163410_148426",
+  "gpytorch_model": "models/abranches_sle_torch.py AbranchesSLETorch: learned RQ, White and Gaussian likelihood noise; log(gamma) targets; isotropic lengthscale; zero mean; float64; L-BFGS-B.",
+  "training_data": "Exact training CSVs from the recorded GPyTorch run: same branch observations, three TEACl AL points, 100 virtual pure points per component.",
+  "pure_properties": "data/output/20261119/liquidus_quadratic_property_estimates_132342_307682",
+  "phase_solver": "Same continuous-root/upper-envelope SLE solver used for the GPyTorch run; this isolates the GP comparison.",
+  "activity_plots": "Fixed slices use minimum and maximum experimentally observed training temperatures, x_i=0..1. Orange crosses mark GPflow and blue open circles mark GPyTorch at each measured (x_i,T); pure-component star markers are omitted. The 100 virtual pure-component training constraints remain in both fits.",
+  "gpflow_version": "2.9.2",
+  "limitations": "TEACl quadratic properties used full TEACl liquidus data. GPflow and GPyTorch use separate optimizers and distinct numerical implementations. Nonfinite fits are flagged and omitted from phase comparison."
+}

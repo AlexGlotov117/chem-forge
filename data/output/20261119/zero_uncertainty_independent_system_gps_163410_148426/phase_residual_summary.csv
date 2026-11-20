@@ -1,0 +1,9 @@
+system,plot_role,n_points,RMSE_T_K,max_absolute_residual_K,max_absolute_gamma_residual,RMSE_gamma
+tetramethylammonium chloride + tetrapropylammonium bromide,activity_fit_at_training_inputs,9,,,2.553863451715266e-05,1.1566213838769418e-05
+tetramethylammonium chloride + tetrapropylammonium bromide,training_system_data,10,0.01144881446028484,0.0188164298086803,,
+tetramethylammonium chloride + tetrapropylammonium chloride,activity_fit_at_training_inputs,10,,,1.3340201547418218e-05,7.656401116415503e-06
+tetramethylammonium chloride + tetrapropylammonium chloride,training_system_data,11,2.085336058211968,6.594148818841973,,
+tetramethylammonium chloride + tetraethylammonium chloride,activity_fit_at_training_inputs,3,,,9.841438924906853e-06,7.278382440403235e-06
+tetramethylammonium chloride + tetraethylammonium chloride,heldout_AL,3,0.00213069006494854,0.0030347336967224,,
+tetramethylammonium chloride + tetraethylammonium chloride,heldout_evaluation,7,6.261770726301232,9.497373971167915,,
+tetramethylammonium chloride + tetraethylammonium chloride,heldout_non_AL,1,,,,

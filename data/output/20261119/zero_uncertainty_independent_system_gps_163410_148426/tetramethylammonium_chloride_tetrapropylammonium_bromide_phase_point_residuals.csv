@@ -1,0 +1,11 @@
+Mixture Name,Source Row,plot_role,x1,T_K,GP_phase_T_central_K,GP_minus_experiment_K
+tetramethylammonium chloride + tetrapropylammonium bromide,21,training_system_data,0.949,600.9,600.9188164298087,0.01881642980868037
+tetramethylammonium chloride + tetrapropylammonium bromide,22,training_system_data,0.9,595.0,594.9976260640784,-0.002373935921582415
+tetramethylammonium chloride + tetrapropylammonium bromide,23,training_system_data,0.8,579.6,579.6019539895808,0.0019539895807838548
+tetramethylammonium chloride + tetrapropylammonium bromide,24,training_system_data,0.698,557.9,557.8890097081779,-0.010990291822054132
+tetramethylammonium chloride + tetrapropylammonium bromide,25,training_system_data,0.599,531.1,531.1078843884044,0.007884388404363563
+tetramethylammonium chloride + tetrapropylammonium bromide,26,training_system_data,0.501,508.2,508.21560655778666,0.015606557786668418
+tetramethylammonium chloride + tetrapropylammonium bromide,27,training_system_data,0.399,,495.33012816260555,
+tetramethylammonium chloride + tetrapropylammonium bromide,28,training_system_data,0.301,496.9,496.8954634616749,-0.004536538325055517
+tetramethylammonium chloride + tetrapropylammonium bromide,29,training_system_data,0.201,515.9,515.8937375314466,-0.006262468553359213
+tetramethylammonium chloride + tetrapropylammonium bromide,30,training_system_data,0.103,527.6,527.5818381426617,-0.018161857338327536

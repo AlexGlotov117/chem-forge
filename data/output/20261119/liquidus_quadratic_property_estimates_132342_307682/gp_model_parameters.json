@@ -1,0 +1,110 @@
+{
+  "tetramethylammonium_chloride_tetrabutylammonium_chloride_component_1": {
+    "rq_variance": 0.792623278797504,
+    "lengthscale": 1.3692558432403779,
+    "rq_alpha": 110635.94358174413,
+    "white_variance": 0.0,
+    "likelihood_variance": 7.414290792730941e-06,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -44.317041401189186,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  },
+  "tetramethylammonium_chloride_tetraethylammonium_bromide_component_1": {
+    "rq_variance": 18.96632831770452,
+    "lengthscale": 1.716523656420085,
+    "rq_alpha": 214784.46477813352,
+    "white_variance": 1.4867972321211323e-300,
+    "likelihood_variance": 0.00042453817091060313,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -15.737637406958722,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  },
+  "tetramethylammonium_chloride_tetraethylammonium_bromide_component_2": {
+    "rq_variance": 9.88727822580699,
+    "lengthscale": 2.282433306543399,
+    "rq_alpha": 85849.26305169273,
+    "white_variance": 0.0,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -43.705462803520966,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  },
+  "tetramethylammonium_chloride_tetraethylammonium_chloride_component_1": {
+    "rq_variance": 1.5022923047960012e-12,
+    "lengthscale": 13.785469274900063,
+    "rq_alpha": 0.7734556582093236,
+    "white_variance": 1.7479024910593822e-33,
+    "likelihood_variance": 3.838154739722932e-05,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -65.9710575124448,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  },
+  "tetramethylammonium_chloride_tetraethylammonium_chloride_component_2": {
+    "rq_variance": 1.774129216748364,
+    "lengthscale": 2.0605387383702767,
+    "rq_alpha": 16947.73222053066,
+    "white_variance": 0.0,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -54.04554133722235,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  },
+  "tetramethylammonium_chloride_tetrapropylammonium_bromide_component_1": {
+    "rq_variance": 0.026263260843894035,
+    "lengthscale": 0.6679523275851421,
+    "rq_alpha": 262536.46611957107,
+    "white_variance": 8.673948518376826e-07,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -52.62793224283567,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  },
+  "tetramethylammonium_chloride_tetrapropylammonium_bromide_component_2": {
+    "rq_variance": 51.511371154535205,
+    "lengthscale": 1.577111949550777,
+    "rq_alpha": 57.18131135249789,
+    "white_variance": 9.139611713522612e-130,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -26.257920316187736,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 1,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  },
+  "tetramethylammonium_chloride_tetrapropylammonium_chloride_component_1": {
+    "rq_variance": 0.05831838943094673,
+    "lengthscale": 1.2041362312692372,
+    "rq_alpha": 135770.3205172505,
+    "white_variance": 1.382726953750397e-05,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -49.51658282524642,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  },
+  "tetramethylammonium_chloride_tetrapropylammonium_chloride_component_2": {
+    "rq_variance": 0.0005543697657686881,
+    "lengthscale": 0.5794811219142026,
+    "rq_alpha": 497693.9968050507,
+    "white_variance": 9.126352996056024e-06,
+    "likelihood_variance": 9.999999974752427e-07,
+    "optimizer_success": true,
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "negative_log_marginal_likelihood": -55.56236847659746,
+    "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+    "used_best_finite_iterate_after_optimizer_failure": false
+  }
+}

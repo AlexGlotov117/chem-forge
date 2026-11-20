@@ -1,0 +1,43 @@
+{
+  "baseline_xT": {
+    "component_1": {
+      "rq_variance": 0.5159188318855237,
+      "lengthscale": 0.3058064343480639,
+      "rq_alpha": 121969.71934142149,
+      "white_variance": 0.0,
+      "likelihood_variance": 9.999999974752427e-07,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "negative_log_marginal_likelihood": -514.7964972029256,
+      "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+      "used_best_finite_iterate_after_optimizer_failure": false
+    },
+    "component_2": {
+      "rq_variance": 432.1240567789433,
+      "lengthscale": 0.548202032382554,
+      "rq_alpha": 367.7512046868632,
+      "white_variance": 0.0,
+      "likelihood_variance": 9.999999974752427e-07,
+      "optimizer_success": false,
+      "optimizer_message": "ABNORMAL: ",
+      "negative_log_marginal_likelihood": -481.9697720943505,
+      "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+      "used_best_finite_iterate_after_optimizer_failure": true
+    }
+  },
+  "descriptor_xT_smiles": {
+    "component_2": {
+      "rq_variance": 6.263258700106424,
+      "lengthscale": 0.9088037784159252,
+      "rq_alpha": 15885.196312434904,
+      "white_variance": 0.0,
+      "likelihood_variance": 9.999999974752427e-07,
+      "optimizer_success": false,
+      "optimizer_message": "ABNORMAL: ",
+      "used_best_finite_iterate_after_optimizer_failure": true,
+      "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+      "training_rows": 308,
+      "descriptor_feature_count": 1
+    }
+  }
+}

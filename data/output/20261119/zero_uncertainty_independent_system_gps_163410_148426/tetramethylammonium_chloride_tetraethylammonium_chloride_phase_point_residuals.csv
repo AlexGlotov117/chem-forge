@@ -1,0 +1,12 @@
+Mixture Name,Source Row,plot_role,x1,T_K,GP_phase_T_central_K,GP_minus_experiment_K
+tetramethylammonium chloride + tetraethylammonium chloride,31,heldout_evaluation,0.946,601.9,605.5174596696676,3.6174596696675962
+tetramethylammonium chloride + tetraethylammonium chloride,32,heldout_evaluation,0.9,596.4,593.5758881133662,-2.824111886633773
+tetramethylammonium chloride + tetraethylammonium chloride,33,heldout_evaluation,0.801,563.1,566.9896895945607,3.88968959456065
+tetramethylammonium chloride + tetraethylammonium chloride,34,heldout_evaluation,0.696,532.3,537.113145043466,4.813145043466079
+tetramethylammonium chloride + tetraethylammonium chloride,35,heldout_AL,0.599,507.7,507.69696526630327,-0.003034733696722469
+tetramethylammonium chloride + tetraethylammonium chloride,36,heldout_AL,0.5,475.7,475.7020499034443,0.002049903444287793
+tetramethylammonium chloride + tetraethylammonium chloride,37,heldout_non_AL,0.4,,441.1604239684602,
+tetramethylammonium chloride + tetraethylammonium chloride,38,heldout_AL,0.3,459.0,459.00045585931787,0.0004558593178671799
+tetramethylammonium chloride + tetraethylammonium chloride,39,heldout_evaluation,0.2,490.9,482.1651641685082,-8.73483583149175
+tetramethylammonium chloride + tetraethylammonium chloride,40,heldout_evaluation,0.111,512.9,503.40262602883206,-9.497373971167917
+tetramethylammonium chloride + tetraethylammonium chloride,41,heldout_evaluation,0.068,520.9,513.9276785581387,-6.972321441861254

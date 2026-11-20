@@ -1,0 +1,24 @@
+{
+  "training_systems": [
+    "tetramethylammonium chloride + tetrapropylammonium bromide",
+    "tetramethylammonium chloride + tetrapropylammonium chloride"
+  ],
+  "heldout_system": "tetramethylammonium chloride + tetraethylammonium chloride",
+  "heldout_AL_point_count": 3,
+  "heldout_evaluation_point_count": 7,
+  "excluded_system": "tetramethylammonium chloride + tetraethylammonium bromide",
+  "excluded_reason": "No second-component SMILES in mixture workbook, so no matching pure-property lookup or descriptor can be established.",
+  "other_nontraining_systems": [
+    "tetramethylammonium chloride + tetrabutylammonium chloride"
+  ],
+  "other_nontraining_reason": "No inferred gamma rows were available because the sampled eutectic minimum is at the composition boundary, leaving the solid branch unresolved.",
+  "selection_method": "Abranches Code 11 ideal first point, then maximum relative posterior standard deviation on the current predicted SLE; three points total.",
+  "target": "ln(activity coefficient) inferred from literature SLE using sampled eutectic branch assignment and constant fusion enthalpy.",
+  "gp_inputs": "component mole fraction and temperature; descriptor model adds only that component's own RDKit Morgan radius-2 1024-bit fingerprint and seven scalar descriptors.",
+  "filtering": "Variance threshold 0.01; absolute-correlation threshold 0.99; mutual information threshold 1e-4; no fallback descriptor.",
+  "input_data": {
+    "pure_properties": "data/input/pure_component_literature.xlsx",
+    "mixture_data": "data/input/mixture_literature.xlsx"
+  },
+  "notes": "Pure-property and mixture Value Source cells are blank in supplied workbooks. The derived gamma targets are inferred, not measured. No uncertainty-weighted GP likelihood is applied. The TMACl/TBACl system is not included in fitting because the sampled minimum is at the edge of its measured composition range; assigning a solid branch would require an unsupported assumption."
+}

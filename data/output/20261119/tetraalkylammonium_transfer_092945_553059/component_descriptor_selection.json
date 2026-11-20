@@ -1,0 +1,31 @@
+{
+  "0": {
+    "indices": [],
+    "selection_error": "No feature in X meets the variance threshold 0.01000 (X contains only one sample)",
+    "selected": []
+  },
+  "1": {
+    "indices": [
+      116
+    ],
+    "raw_count": 1031,
+    "distinct_training_chemicals": 3,
+    "variance_threshold": 0.01,
+    "after_variance": 10,
+    "correlation_threshold": 0.99,
+    "after_collinearity": 2,
+    "mi_scope": "all_training",
+    "mi_rows": 308,
+    "acquired_observations": 8,
+    "mi_threshold": 0.0001,
+    "fallback_used": false,
+    "max_features": 30,
+    "selected": [
+      {
+        "feature_index": 116,
+        "name": "Morgan radius-2 bit 116",
+        "mutual_information": 0.004703012298021836
+      }
+    ]
+  }
+}

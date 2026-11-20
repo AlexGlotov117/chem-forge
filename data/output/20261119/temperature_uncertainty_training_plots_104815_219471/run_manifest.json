@@ -1,0 +1,19 @@
+{
+  "source_run": "data/output/20261119/tetraalkylammonium_transfer_092945_553059",
+  "training_systems": [
+    "tetramethylammonium chloride + tetrapropylammonium bromide",
+    "tetramethylammonium chloride + tetrapropylammonium chloride"
+  ],
+  "temperature_standard_uncertainties_K": [
+    20.0,
+    30.0,
+    40.0,
+    50.0
+  ],
+  "target_uncertainty": "Independent binary SLE-temperature and pure melting-temperature errors, each using the scenario sigma_T: sigma_ln_gamma^2 = [Hfus/(R*T^2)*sigma_T]^2 + [Hfus/(R*Tm^2)*sigma_T]^2. Hfus uncertainty is zero.",
+  "pure_melting_point_uncertainty_handling": "The scenario sigma_T is assigned to pure melting temperature. Any Value Uncertainty already recorded in the pure-property input is not combined again.",
+  "GP": "Independent pooled component-position GPs; inputs are component mole fraction and reported central SLE temperature. Fixed heteroscedastic ln(gamma) likelihood, learned additional noise, RQ + White kernel.",
+  "intervals": "Activity plots show propagated target 95% intervals and latent GP posterior 95% intervals in gamma space, including the fitted activity-coefficient path along each GP-predicted SLE branch to x_i=1. Phase diagrams show posterior mean only.",
+  "training_scope": "Both full training systems plus the three acquired TMACl/TEACl points used in the source run. All plotted training-system activity-coefficient observations are included in fitting.",
+  "limitation": "The GP temperature coordinate remains the reported central binary SLE temperature; input-temperature uncertainty and systematic pure-property source offsets are not modeled."
+}

@@ -1,0 +1,174 @@
+{
+  "tetramethylammonium_chloride_tetrapropylammonium_bromide": {
+    "component_1": {
+      "gpflow": {
+        "kernel": {
+          ".kernels[0].variance": 0.03338168187390754,
+          ".kernels[0].lengthscales": 0.8299500555336589,
+          ".kernels[0].alpha": 256466.89876023558,
+          ".kernels[1].variance": 0.0
+        },
+        "likelihood_variance": 1e-06,
+        "optimizer_warnings": [
+          "GP optimizer failed to converge."
+        ],
+        "finite_training_predictions": true
+      },
+      "gpytorch": {
+        "rq_variance": 0.033379276313719286,
+        "lengthscale": 0.8299533281295915,
+        "rq_alpha": 96323.36743848011,
+        "white_variance": 0.0,
+        "likelihood_variance": 9.999999974752427e-07,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "negative_log_marginal_likelihood": -574.9696318197856,
+        "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+        "used_best_finite_iterate_after_optimizer_failure": false,
+        "finite_training_predictions": true
+      },
+      "training_rows": 106
+    },
+    "component_2": {
+      "gpflow": {
+        "kernel": {
+          ".kernels[0].variance": 3633252241.6780295,
+          ".kernels[0].lengthscales": 637831.644584774,
+          ".kernels[0].alpha": 2505480822.531604,
+          ".kernels[1].variance": 0.0
+        },
+        "likelihood_variance": 1e-06,
+        "optimizer_warnings": [
+          "GP optimizer failed to converge."
+        ],
+        "finite_training_predictions": false
+      },
+      "gpytorch": {
+        "rq_variance": 14539.0193751882,
+        "lengthscale": 6.146768471483372,
+        "rq_alpha": 15368.612483139368,
+        "white_variance": 0.0,
+        "likelihood_variance": 9.999999974752427e-07,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "negative_log_marginal_likelihood": -551.2642336350599,
+        "rejected_nonfinite_or_nonpositive_definite_steps": 2,
+        "used_best_finite_iterate_after_optimizer_failure": false,
+        "finite_training_predictions": true
+      },
+      "training_rows": 103
+    }
+  },
+  "tetramethylammonium_chloride_tetrapropylammonium_chloride": {
+    "component_1": {
+      "gpflow": {
+        "kernel": {
+          ".kernels[0].variance": 0.022101213336859722,
+          ".kernels[0].lengthscales": 0.7932688014892585,
+          ".kernels[0].alpha": 3.239914818234442,
+          ".kernels[1].variance": 2.341731794857186e-15
+        },
+        "likelihood_variance": 1.0000005119548331e-06,
+        "optimizer_warnings": [],
+        "finite_training_predictions": true
+      },
+      "gpytorch": {
+        "rq_variance": 0.022057593730632093,
+        "lengthscale": 0.7922002075504299,
+        "rq_alpha": 3.2621802302724787,
+        "white_variance": 1.7415781431938453e-15,
+        "likelihood_variance": 1.0000000539523607e-06,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "negative_log_marginal_likelihood": -570.0596783811226,
+        "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+        "used_best_finite_iterate_after_optimizer_failure": false,
+        "finite_training_predictions": true
+      },
+      "training_rows": 106
+    },
+    "component_2": {
+      "gpflow": {
+        "kernel": {
+          ".kernels[0].variance": 0.0005240954978885967,
+          ".kernels[0].lengthscales": 0.34458236375144297,
+          ".kernels[0].alpha": 12360.855253595379,
+          ".kernels[1].variance": 1.1004667958666688e-196
+        },
+        "likelihood_variance": 1e-06,
+        "optimizer_warnings": [],
+        "finite_training_predictions": true
+      },
+      "gpytorch": {
+        "rq_variance": 0.0005240743863912908,
+        "lengthscale": 0.3445923110617937,
+        "rq_alpha": 14961.968673725927,
+        "white_variance": 1.7510851858575828e-234,
+        "likelihood_variance": 9.999999974752427e-07,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "negative_log_marginal_likelihood": -572.1191654981574,
+        "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+        "used_best_finite_iterate_after_optimizer_failure": false,
+        "finite_training_predictions": true
+      },
+      "training_rows": 104
+    }
+  },
+  "tetramethylammonium_chloride_tetraethylammonium_chloride": {
+    "component_1": {
+      "gpflow": {
+        "kernel": {
+          ".kernels[0].variance": 1.8017662244159156e-05,
+          ".kernels[0].lengthscales": 0.5960743791649882,
+          ".kernels[0].alpha": 26780.130160839002,
+          ".kernels[1].variance": 0.0
+        },
+        "likelihood_variance": 1e-06,
+        "optimizer_warnings": [],
+        "finite_training_predictions": true
+      },
+      "gpytorch": {
+        "rq_variance": 1.8012623666025832e-05,
+        "lengthscale": 0.5960256698749493,
+        "rq_alpha": 334071.48177349445,
+        "white_variance": 0.0,
+        "likelihood_variance": 9.999999974752427e-07,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "negative_log_marginal_likelihood": -591.235513942179,
+        "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+        "used_best_finite_iterate_after_optimizer_failure": false,
+        "finite_training_predictions": true
+      },
+      "training_rows": 102
+    },
+    "component_2": {
+      "gpflow": {
+        "kernel": {
+          ".kernels[0].variance": 265.11379990421904,
+          ".kernels[0].lengthscales": 57.64805073562726,
+          ".kernels[0].alpha": 327.1852022507489,
+          ".kernels[1].variance": 7.03457383050182e-19
+        },
+        "likelihood_variance": 1e-06,
+        "optimizer_warnings": [],
+        "finite_training_predictions": true
+      },
+      "gpytorch": {
+        "rq_variance": 275.1100504309068,
+        "lengthscale": 58.74197267822451,
+        "rq_alpha": 334.428091894089,
+        "white_variance": 2.55745039983379e-19,
+        "likelihood_variance": 9.999999974752427e-07,
+        "optimizer_success": false,
+        "optimizer_message": "ABNORMAL: ",
+        "negative_log_marginal_likelihood": -575.9725209355283,
+        "rejected_nonfinite_or_nonpositive_definite_steps": 0,
+        "used_best_finite_iterate_after_optimizer_failure": true,
+        "finite_training_predictions": true
+      },
+      "training_rows": 101
+    }
+  }
+}
