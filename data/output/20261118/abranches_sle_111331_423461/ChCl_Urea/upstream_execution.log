@@ -1,2 +1,0 @@
-/home/alexa/Scripts/Eutectics/reference/ACAL/Code/lib/mlAux.py:534: UserWarning: GP optimizer failed to converge.
-  warnings.warn('GP optimizer failed to converge.')

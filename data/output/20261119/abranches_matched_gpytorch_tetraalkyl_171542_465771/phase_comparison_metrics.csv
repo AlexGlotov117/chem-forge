@@ -1,4 +1,0 @@
-system,GPflow_fit_valid,GPyTorch_fit_valid,max_abs_GPflow_minus_GPyTorch_phase_K,RMSE_GPflow_minus_GPyTorch_phase_K
-tetramethylammonium chloride + tetrapropylammonium bromide,False,True,,
-tetramethylammonium chloride + tetrapropylammonium chloride,True,True,0.01679146177121993,0.003938576796533845
-tetramethylammonium chloride + tetraethylammonium chloride,True,True,0.00011313130107737379,4.943484137634361e-05

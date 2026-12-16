@@ -1,2168 +1,0 @@
-Computing SLE:   0%|          | 0/99 [00:00<?, ?it/s]Computing SLE: 100%|██████████| 99/99 [00:00<00:00, 87142.94it/s]
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:534: UserWarning: GP optimizer failed to converge.
-  warnings.warn('GP optimizer failed to converge.')
-Computing SLE:   0%|          | 0/99 [00:00<?, ?it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   1%|          | 1/99 [00:00<00:35,  2.79it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   2%|▏         | 2/99 [00:00<00:33,  2.89it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   3%|▎         | 3/99 [00:01<00:32,  2.92it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   4%|▍         | 4/99 [00:01<00:32,  2.90it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   5%|▌         | 5/99 [00:01<00:32,  2.90it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   6%|▌         | 6/99 [00:02<00:35,  2.64it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   7%|▋         | 7/99 [00:02<00:33,  2.74it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   8%|▊         | 8/99 [00:02<00:32,  2.80it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   9%|▉         | 9/99 [00:03<00:31,  2.86it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  10%|█         | 10/99 [00:03<00:30,  2.88it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  11%|█         | 11/99 [00:03<00:30,  2.89it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  12%|█▏        | 12/99 [00:04<00:29,  2.91it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  13%|█▎        | 13/99 [00:04<00:29,  2.89it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  14%|█▍        | 14/99 [00:04<00:29,  2.87it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  15%|█▌        | 15/99 [00:05<00:28,  2.91it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  16%|█▌        | 16/99 [00:05<00:28,  2.96it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  17%|█▋        | 17/99 [00:05<00:28,  2.93it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  18%|█▊        | 18/99 [00:06<00:27,  2.93it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  19%|█▉        | 19/99 [00:06<00:27,  2.96it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  20%|██        | 20/99 [00:06<00:27,  2.91it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  21%|██        | 21/99 [00:07<00:26,  2.95it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  22%|██▏       | 22/99 [00:07<00:26,  2.90it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  23%|██▎       | 23/99 [00:07<00:26,  2.90it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  24%|██▍       | 24/99 [00:08<00:25,  2.93it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  25%|██▌       | 25/99 [00:08<00:25,  2.94it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  26%|██▋       | 26/99 [00:08<00:24,  2.96it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  27%|██▋       | 27/99 [00:09<00:24,  2.98it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  28%|██▊       | 28/99 [00:09<00:23,  2.96it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  29%|██▉       | 29/99 [00:10<00:24,  2.92it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  30%|███       | 30/99 [00:10<00:24,  2.87it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  31%|███▏      | 31/99 [00:10<00:23,  2.91it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  32%|███▏      | 32/99 [00:11<00:22,  2.92it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  33%|███▎      | 33/99 [00:11<00:22,  2.93it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  34%|███▍      | 34/99 [00:11<00:22,  2.95it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  35%|███▌      | 35/99 [00:12<00:21,  2.98it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  36%|███▋      | 36/99 [00:12<00:21,  2.99it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  37%|███▋      | 37/99 [00:12<00:20,  3.00it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  38%|███▊      | 38/99 [00:13<00:20,  2.93it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  39%|███▉      | 39/99 [00:13<00:20,  2.98it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  40%|████      | 40/99 [00:13<00:19,  2.97it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  41%|████▏     | 41/99 [00:14<00:19,  2.97it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  42%|████▏     | 42/99 [00:14<00:19,  2.99it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  43%|████▎     | 43/99 [00:14<00:18,  3.00it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  44%|████▍     | 44/99 [00:15<00:18,  3.00it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  45%|████▌     | 45/99 [00:15<00:17,  3.02it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  46%|████▋     | 46/99 [00:15<00:17,  2.99it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  47%|████▋     | 47/99 [00:16<00:17,  3.02it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  48%|████▊     | 48/99 [00:16<00:16,  3.02it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  49%|████▉     | 49/99 [00:16<00:16,  3.03it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  51%|█████     | 50/99 [00:17<00:16,  3.04it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  52%|█████▏    | 51/99 [00:17<00:15,  3.05it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  53%|█████▎    | 52/99 [00:17<00:15,  3.04it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  54%|█████▎    | 53/99 [00:18<00:15,  2.99it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  55%|█████▍    | 54/99 [00:18<00:15,  2.88it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  56%|█████▌    | 55/99 [00:18<00:15,  2.85it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  57%|█████▋    | 56/99 [00:19<00:14,  2.88it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  58%|█████▊    | 57/99 [00:19<00:14,  2.94it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  59%|█████▊    | 58/99 [00:19<00:13,  2.94it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  60%|█████▉    | 59/99 [00:20<00:13,  2.95it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  61%|██████    | 60/99 [00:20<00:13,  2.98it/s]Computing SLE:  62%|██████▏   | 61/99 [00:20<00:12,  3.02it/s]Computing SLE:  63%|██████▎   | 62/99 [00:21<00:13,  2.84it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  64%|██████▎   | 63/99 [00:21<00:12,  2.81it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  65%|██████▍   | 64/99 [00:21<00:12,  2.74it/s]Computing SLE:  66%|██████▌   | 65/99 [00:22<00:12,  2.82it/s]Computing SLE:  67%|██████▋   | 66/99 [00:22<00:11,  2.86it/s]Computing SLE:  68%|██████▊   | 67/99 [00:22<00:10,  2.94it/s]Computing SLE:  69%|██████▊   | 68/99 [00:23<00:10,  2.84it/s]Computing SLE:  70%|██████▉   | 69/99 [00:23<00:11,  2.55it/s]Computing SLE:  71%|███████   | 70/99 [00:24<00:11,  2.60it/s]Computing SLE:  72%|███████▏  | 71/99 [00:24<00:10,  2.73it/s]Computing SLE:  73%|███████▎  | 72/99 [00:24<00:09,  2.83it/s]Computing SLE:  74%|███████▎  | 73/99 [00:25<00:10,  2.59it/s]Computing SLE:  75%|███████▍  | 74/99 [00:25<00:09,  2.76it/s]Computing SLE:  76%|███████▌  | 75/99 [00:25<00:08,  2.84it/s]Computing SLE:  77%|███████▋  | 76/99 [00:26<00:07,  2.89it/s]Computing SLE:  78%|███████▊  | 77/99 [00:26<00:07,  2.95it/s]Computing SLE:  79%|███████▉  | 78/99 [00:26<00:07,  2.96it/s]Computing SLE:  80%|███████▉  | 79/99 [00:27<00:06,  2.98it/s]Computing SLE:  81%|████████  | 80/99 [00:27<00:06,  3.03it/s]Computing SLE:  82%|████████▏ | 81/99 [00:27<00:05,  3.04it/s]Computing SLE:  83%|████████▎ | 82/99 [00:28<00:05,  3.01it/s]Computing SLE:  84%|████████▍ | 83/99 [00:28<00:05,  3.06it/s]Computing SLE:  85%|████████▍ | 84/99 [00:28<00:04,  3.03it/s]Computing SLE:  86%|████████▌ | 85/99 [00:29<00:04,  3.03it/s]Computing SLE:  87%|████████▋ | 86/99 [00:29<00:04,  2.85it/s]Computing SLE:  88%|████████▊ | 87/99 [00:29<00:04,  2.81it/s]Computing SLE:  89%|████████▉ | 88/99 [00:30<00:04,  2.75it/s]Computing SLE:  90%|████████▉ | 89/99 [00:30<00:03,  2.90it/s]Computing SLE:  91%|█████████ | 90/99 [00:30<00:02,  3.01it/s]Computing SLE:  92%|█████████▏| 91/99 [00:31<00:02,  3.02it/s]Computing SLE:  93%|█████████▎| 92/99 [00:31<00:02,  2.94it/s]Computing SLE:  94%|█████████▍| 93/99 [00:32<00:02,  2.58it/s]Computing SLE:  95%|█████████▍| 94/99 [00:32<00:02,  2.49it/s]Computing SLE:  96%|█████████▌| 95/99 [00:32<00:01,  2.47it/s]Computing SLE:  97%|█████████▋| 96/99 [00:33<00:01,  2.51it/s]Computing SLE:  98%|█████████▊| 97/99 [00:33<00:00,  2.71it/s]Computing SLE:  99%|█████████▉| 98/99 [00:34<00:00,  2.68it/s]Computing SLE: 100%|██████████| 99/99 [00:34<00:00,  2.54it/s]Computing SLE: 100%|██████████| 99/99 [00:34<00:00,  2.87it/s]
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:534: UserWarning: GP optimizer failed to converge.
-  warnings.warn('GP optimizer failed to converge.')
-Computing SLE:   0%|          | 0/99 [00:00<?, ?it/s]Computing SLE:   1%|          | 1/99 [00:00<00:55,  1.77it/s]Computing SLE:   2%|▏         | 2/99 [00:01<00:51,  1.87it/s]Computing SLE:   3%|▎         | 3/99 [00:01<00:54,  1.75it/s]Computing SLE:   4%|▍         | 4/99 [00:02<00:50,  1.88it/s]Computing SLE:   5%|▌         | 5/99 [00:02<00:44,  2.12it/s]Computing SLE:   6%|▌         | 6/99 [00:02<00:41,  2.26it/s]Computing SLE:   7%|▋         | 7/99 [00:03<00:37,  2.42it/s]Computing SLE:   8%|▊         | 8/99 [00:03<00:34,  2.61it/s]Computing SLE:   9%|▉         | 9/99 [00:03<00:32,  2.76it/s]Computing SLE:  10%|█         | 10/99 [00:04<00:32,  2.73it/s]Computing SLE:  11%|█         | 11/99 [00:04<00:30,  2.86it/s]Computing SLE:  12%|█▏        | 12/99 [00:04<00:29,  2.92it/s]Computing SLE:  13%|█▎        | 13/99 [00:05<00:29,  2.89it/s]Computing SLE:  14%|█▍        | 14/99 [00:05<00:29,  2.84it/s]Computing SLE:  15%|█▌        | 15/99 [00:06<00:30,  2.74it/s]Computing SLE:  16%|█▌        | 16/99 [00:06<00:30,  2.74it/s]Computing SLE:  17%|█▋        | 17/99 [00:06<00:30,  2.69it/s]Computing SLE:  18%|█▊        | 18/99 [00:07<00:28,  2.83it/s]Computing SLE:  19%|█▉        | 19/99 [00:07<00:27,  2.89it/s]Computing SLE:  20%|██        | 20/99 [00:07<00:27,  2.91it/s]Computing SLE:  21%|██        | 21/99 [00:08<00:25,  3.08it/s]Computing SLE:  22%|██▏       | 22/99 [00:08<00:23,  3.22it/s]Computing SLE:  23%|██▎       | 23/99 [00:08<00:22,  3.36it/s]Computing SLE:  24%|██▍       | 24/99 [00:08<00:22,  3.40it/s]Computing SLE:  25%|██▌       | 25/99 [00:09<00:23,  3.14it/s]Computing SLE:  26%|██▋       | 26/99 [00:09<00:23,  3.07it/s]Computing SLE:  27%|██▋       | 27/99 [00:09<00:23,  3.11it/s]Computing SLE:  28%|██▊       | 28/99 [00:10<00:21,  3.23it/s]Computing SLE:  29%|██▉       | 29/99 [00:10<00:20,  3.38it/s]Computing SLE:  30%|███       | 30/99 [00:10<00:19,  3.57it/s]Computing SLE:  31%|███▏      | 31/99 [00:10<00:18,  3.72it/s]Computing SLE:  32%|███▏      | 32/99 [00:11<00:18,  3.70it/s]Computing SLE:  33%|███▎      | 33/99 [00:11<00:17,  3.81it/s]Computing SLE:  34%|███▍      | 34/99 [00:11<00:17,  3.76it/s]Computing SLE:  35%|███▌      | 35/99 [00:11<00:17,  3.76it/s]Computing SLE:  36%|███▋      | 36/99 [00:12<00:17,  3.68it/s]Computing SLE:  37%|███▋      | 37/99 [00:12<00:17,  3.48it/s]Computing SLE:  38%|███▊      | 38/99 [00:12<00:18,  3.29it/s]Computing SLE:  39%|███▉      | 39/99 [00:13<00:20,  2.92it/s]Computing SLE:  40%|████      | 40/99 [00:13<00:19,  3.05it/s]Computing SLE:  41%|████▏     | 41/99 [00:13<00:18,  3.06it/s]Computing SLE:  42%|████▏     | 42/99 [00:14<00:17,  3.31it/s]Computing SLE:  43%|████▎     | 43/99 [00:14<00:16,  3.30it/s]Computing SLE:  44%|████▍     | 44/99 [00:14<00:16,  3.38it/s]Computing SLE:  45%|████▌     | 45/99 [00:15<00:15,  3.45it/s]Computing SLE:  46%|████▋     | 46/99 [00:15<00:15,  3.48it/s]Computing SLE:  47%|████▋     | 47/99 [00:15<00:14,  3.53it/s]Computing SLE:  48%|████▊     | 48/99 [00:16<00:15,  3.29it/s]Computing SLE:  49%|████▉     | 49/99 [00:16<00:14,  3.44it/s]Computing SLE:  51%|█████     | 50/99 [00:16<00:14,  3.33it/s]Computing SLE:  51%|█████     | 50/99 [00:16<00:16,  2.97it/s]
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-Computing SLE:   0%|          | 0/99 [00:00<?, ?it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   1%|          | 1/99 [00:00<00:36,  2.68it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   2%|▏         | 2/99 [00:00<00:34,  2.81it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   3%|▎         | 3/99 [00:01<00:34,  2.82it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   4%|▍         | 4/99 [00:01<00:33,  2.79it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   5%|▌         | 5/99 [00:01<00:33,  2.78it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   6%|▌         | 6/99 [00:02<00:33,  2.76it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   7%|▋         | 7/99 [00:02<00:35,  2.60it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   8%|▊         | 8/99 [00:02<00:34,  2.64it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:   9%|▉         | 9/99 [00:03<00:34,  2.63it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  10%|█         | 10/99 [00:03<00:35,  2.54it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  11%|█         | 11/99 [00:04<00:35,  2.49it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  12%|█▏        | 12/99 [00:04<00:35,  2.42it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  13%|█▎        | 13/99 [00:05<00:36,  2.38it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  14%|█▍        | 14/99 [00:05<00:38,  2.23it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  15%|█▌        | 15/99 [00:06<00:37,  2.26it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  16%|█▌        | 16/99 [00:06<00:36,  2.26it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  17%|█▋        | 17/99 [00:06<00:36,  2.22it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  18%|█▊        | 18/99 [00:07<00:38,  2.11it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  19%|█▉        | 19/99 [00:07<00:39,  2.04it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  20%|██        | 20/99 [00:08<00:41,  1.92it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  21%|██        | 21/99 [00:09<00:40,  1.93it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  22%|██▏       | 22/99 [00:09<00:39,  1.96it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  23%|██▎       | 23/99 [00:10<00:39,  1.93it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  24%|██▍       | 24/99 [00:10<00:39,  1.89it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  25%|██▌       | 25/99 [00:11<00:38,  1.90it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  26%|██▋       | 26/99 [00:11<00:38,  1.91it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  27%|██▋       | 27/99 [00:12<00:40,  1.79it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  28%|██▊       | 28/99 [00:12<00:39,  1.82it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  29%|██▉       | 29/99 [00:13<00:38,  1.81it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  30%|███       | 30/99 [00:14<00:39,  1.73it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  31%|███▏      | 31/99 [00:14<00:39,  1.72it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  32%|███▏      | 32/99 [00:15<00:37,  1.79it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  33%|███▎      | 33/99 [00:15<00:36,  1.83it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  34%|███▍      | 34/99 [00:16<00:35,  1.85it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  35%|███▌      | 35/99 [00:16<00:33,  1.90it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  36%|███▋      | 36/99 [00:17<00:31,  1.99it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  37%|███▋      | 37/99 [00:17<00:29,  2.07it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  38%|███▊      | 38/99 [00:18<00:28,  2.14it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  39%|███▉      | 39/99 [00:18<00:27,  2.19it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  40%|████      | 40/99 [00:18<00:27,  2.18it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  41%|████▏     | 41/99 [00:19<00:26,  2.23it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  42%|████▏     | 42/99 [00:19<00:25,  2.28it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  43%|████▎     | 43/99 [00:20<00:23,  2.35it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  44%|████▍     | 44/99 [00:20<00:22,  2.41it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  45%|████▌     | 45/99 [00:20<00:21,  2.49it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  46%|████▋     | 46/99 [00:21<00:20,  2.58it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  47%|████▋     | 47/99 [00:21<00:20,  2.58it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  48%|████▊     | 48/99 [00:21<00:19,  2.66it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  49%|████▉     | 49/99 [00:22<00:18,  2.75it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  51%|█████     | 50/99 [00:22<00:17,  2.80it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  52%|█████▏    | 51/99 [00:22<00:16,  2.88it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  53%|█████▎    | 52/99 [00:23<00:16,  2.92it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  54%|█████▎    | 53/99 [00:23<00:15,  2.94it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  55%|█████▍    | 54/99 [00:23<00:15,  2.97it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  56%|█████▌    | 55/99 [00:24<00:14,  2.95it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  57%|█████▋    | 56/99 [00:24<00:14,  3.03it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  58%|█████▊    | 57/99 [00:24<00:13,  3.10it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  59%|█████▊    | 58/99 [00:25<00:13,  3.12it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  60%|█████▉    | 59/99 [00:25<00:12,  3.14it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  61%|██████    | 60/99 [00:25<00:12,  3.23it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  62%|██████▏   | 61/99 [00:26<00:11,  3.26it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  63%|██████▎   | 62/99 [00:26<00:11,  3.31it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  64%|██████▎   | 63/99 [00:26<00:10,  3.31it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  65%|██████▍   | 64/99 [00:27<00:10,  3.28it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  66%|██████▌   | 65/99 [00:27<00:10,  3.34it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  67%|██████▋   | 66/99 [00:27<00:09,  3.33it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  68%|██████▊   | 67/99 [00:27<00:09,  3.40it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  69%|██████▊   | 68/99 [00:28<00:09,  3.43it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  70%|██████▉   | 69/99 [00:28<00:08,  3.45it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  71%|███████   | 70/99 [00:28<00:08,  3.47it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  72%|███████▏  | 71/99 [00:29<00:08,  3.49it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  73%|███████▎  | 72/99 [00:29<00:07,  3.54it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  74%|███████▎  | 73/99 [00:29<00:07,  3.49it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  75%|███████▍  | 74/99 [00:29<00:07,  3.54it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  76%|███████▌  | 75/99 [00:30<00:06,  3.59it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  77%|███████▋  | 76/99 [00:30<00:06,  3.60it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  78%|███████▊  | 77/99 [00:30<00:06,  3.37it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  79%|███████▉  | 78/99 [00:31<00:05,  3.53it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  80%|███████▉  | 79/99 [00:31<00:05,  3.66it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  81%|████████  | 80/99 [00:31<00:05,  3.66it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  82%|████████▏ | 81/99 [00:31<00:04,  3.71it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  83%|████████▎ | 82/99 [00:32<00:04,  3.77it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  84%|████████▍ | 83/99 [00:32<00:04,  3.68it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  85%|████████▍ | 84/99 [00:32<00:04,  3.74it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  86%|████████▌ | 85/99 [00:32<00:03,  3.80it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  87%|████████▋ | 86/99 [00:33<00:03,  3.87it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  88%|████████▊ | 87/99 [00:33<00:03,  3.85it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  89%|████████▉ | 88/99 [00:33<00:02,  3.80it/s]Computing SLE:  90%|████████▉ | 89/99 [00:33<00:02,  3.87it/s]Computing SLE:  91%|█████████ | 90/99 [00:34<00:02,  3.80it/s]Computing SLE:  92%|█████████▏| 91/99 [00:34<00:02,  3.87it/s]/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-Computing SLE:  93%|█████████▎| 92/99 [00:34<00:01,  3.91it/s]Computing SLE:  94%|█████████▍| 93/99 [00:34<00:01,  3.94it/s]Computing SLE:  95%|█████████▍| 94/99 [00:35<00:01,  3.77it/s]Computing SLE:  96%|█████████▌| 95/99 [00:35<00:01,  3.86it/s]Computing SLE:  97%|█████████▋| 96/99 [00:35<00:00,  3.92it/s]Computing SLE:  98%|█████████▊| 97/99 [00:35<00:00,  4.01it/s]Computing SLE:  99%|█████████▉| 98/99 [00:36<00:00,  4.08it/s]Computing SLE: 100%|██████████| 99/99 [00:36<00:00,  4.18it/s]Computing SLE: 100%|██████████| 99/99 [00:36<00:00,  2.72it/s]
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-findfont: Generic family 'serif' not found because none of the following families were found: Times New Roman
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/thermoAux.py:257: OptimizeWarning: Initial guess is not within the specified bounds
-  results=scipy.optimize.minimize(objective,
-Computing SLE:   0%|          | 0/99 [00:00<?, ?it/s]Computing SLE:  29%|██▉       | 29/99 [00:00<00:00, 281.12it/s]Computing SLE:  59%|█████▊    | 58/99 [00:00<00:00, 273.70it/s]Computing SLE:  81%|████████  | 80/99 [00:00<00:00, 298.35it/s]

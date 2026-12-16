@@ -1,6 +1,0 @@
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:534: UserWarning: GP optimizer failed to converge.
-  warnings.warn('GP optimizer failed to converge.')
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:534: UserWarning: GP optimizer failed to converge.
-  warnings.warn('GP optimizer failed to converge.')
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/thermoAux.py:257: OptimizeWarning: Initial guess is not within the specified bounds
-  results=scipy.optimize.minimize(objective,

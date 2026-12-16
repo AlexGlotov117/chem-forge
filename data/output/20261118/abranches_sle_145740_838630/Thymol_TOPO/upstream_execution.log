@@ -1,4 +1,0 @@
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/mlAux.py:580: RuntimeWarning: invalid value encountered in sqrt
-  STD=Y*numpy.sqrt(GP_Var)
-/home/alexa/Scripts/Eutectics/reference/ACAL/cbb5a5f/Code/lib/thermoAux.py:257: OptimizeWarning: Initial guess is not within the specified bounds
-  results=scipy.optimize.minimize(objective,

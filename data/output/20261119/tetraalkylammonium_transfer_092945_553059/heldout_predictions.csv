@@ -1,8 +1,0 @@
-Mixture Name,Source Row,component,chemical,x_i,T_K,gamma_observed,ln_gamma_observed,gamma_predicted_xT,gamma_std_xT,gamma_predicted_xT_descriptor,gamma_std_xT_descriptor
-tetramethylammonium chloride + tetraethylammonium chloride,31,1,tetramethylammonium chloride,0.946,601.9,0.830272939654545,-0.186000789291205,0.826725182898132,0.0005916851512822782,,
-tetramethylammonium chloride + tetraethylammonium chloride,32,1,tetramethylammonium chloride,0.9,596.4,0.8403717375642344,-0.1739109403194847,0.8412940551240156,0.001115993938529241,,
-tetramethylammonium chloride + tetraethylammonium chloride,33,1,tetramethylammonium chloride,0.801,563.1,0.7395329737961183,-0.3017364085134994,0.7382294381188576,0.007270123727935909,,
-tetramethylammonium chloride + tetraethylammonium chloride,34,1,tetramethylammonium chloride,0.696,532.3,0.6606996670405062,-0.4144559038960136,0.6653770057544963,0.014581767186102742,,
-tetramethylammonium chloride + tetraethylammonium chloride,39,2,tetraethylammonium chloride,0.8,490.9,0.4834176283947419,-0.7268743438668341,0.6792597417680231,0.14337040025471534,0.3539207577481141,0.5181235670795523
-tetramethylammonium chloride + tetraethylammonium chloride,40,2,tetraethylammonium chloride,0.889,512.9,0.7453681736402222,-0.2938769898699579,1.0392797746240674,0.08893047409349353,0.6459063355245973,0.9919442210085183
-tetramethylammonium chloride + tetraethylammonium chloride,41,2,tetraethylammonium chloride,0.932,520.9,0.8550648678530741,-0.1565779440892665,1.3449668551633875,0.07273639352962898,0.8322993992471651,0.911266966955039

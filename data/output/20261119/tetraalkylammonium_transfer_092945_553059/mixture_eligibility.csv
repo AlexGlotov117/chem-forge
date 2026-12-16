@@ -1,6 +1,0 @@
-Mixture Name,Role,source_rows,inferred_gamma_rows,eutectic_point_unassigned_rows,unresolved_branch_rows,missing_smiles_rows,reason
-tetramethylammonium chloride + tetrabutylammonium chloride,excluded from GP fitting,9,0,0,9,0,Sampled minimum lies at a composition boundary; solid-branch assignment is unresolved.
-tetramethylammonium chloride + tetraethylammonium bromide,excluded from GP fitting,10,0,0,0,10,Missing component SMILES in mixture workbook; corresponding pure properties also unavailable.
-tetramethylammonium chloride + tetraethylammonium chloride,"heldout; three AL points used, remaining points evaluated",11,10,1,0,0,Pure properties present; inferred activity-coefficient targets available.
-tetramethylammonium chloride + tetrapropylammonium bromide,training system,10,9,1,0,0,Pure properties present; inferred activity-coefficient targets available.
-tetramethylammonium chloride + tetrapropylammonium chloride,training system,11,10,1,0,0,Pure properties present; inferred activity-coefficient targets available.

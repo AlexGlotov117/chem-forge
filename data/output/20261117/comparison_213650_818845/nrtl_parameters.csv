@@ -1,5 +1,0 @@
-Mixture Name,a12_J_per_mol,a21_J_per_mol,alpha,fit_cost,fit_message,status
-potassium chloride + lithium chloride,-6314.979510063511,-7411.796977110111,0.3,0.01104298116746668,`gtol` termination condition is satisfied.,fit
-tetramethylammonium chloride + tetraethylammonium chloride,-15480.959702833956,-666.0599527328048,0.3,0.08921504578993374,`gtol` termination condition is satisfied.,fit
-tetramethylammonium chloride + tetrapropylammonium bromide,5172.247282331805,-7098.676519589728,0.3,0.04903022618363989,`gtol` termination condition is satisfied.,fit
-tetramethylammonium chloride + tetrapropylammonium chloride,-16731.00918822682,-6249.0500022572105,0.3,0.27836663305278214,`gtol` termination condition is satisfied.,fit
