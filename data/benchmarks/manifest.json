@@ -1,0 +1,57 @@
+[
+  {
+    "path": "data/benchmarks/sle_v1/inputs/source_uncertainty.csv",
+    "source": "data/output/20261203/hybrid_gp_nrtl/01_temperature_gp/inputs/source_uncertainty.csv",
+    "sha256": "fdb3db4ca93d775fde58df37243acf7b449c996efd1fadede0becaf78a9c6dfe"
+  },
+  {
+    "path": "data/benchmarks/sle_v1/inputs/frozen_roles.csv",
+    "source": "data/output/20261203/hybrid_gp_nrtl/01_temperature_gp/inputs/frozen_roles.csv",
+    "sha256": "5bc2ba3507fdb218fb49b90eb3012bc03185f98a689668986e583c53a969d2b9"
+  },
+  {
+    "path": "data/benchmarks/sle_v1/inputs/observations.csv",
+    "source": "data/output/20261203/hybrid_gp_nrtl/01_temperature_gp/inputs/observations.csv",
+    "sha256": "7f4b8cd9506de2d3c140d55d989034f1482084ff49e6600f0ab997bc75148f15"
+  },
+  {
+    "path": "data/benchmarks/sle_v1/inputs/metadata.json",
+    "source": "data/output/20261203/hybrid_gp_nrtl/01_temperature_gp/inputs/metadata.json",
+    "sha256": "e01da7b1739247e49b487394f6e86f57a0ebeaaf5ee0c3bfb65e13c0bd4a06a4"
+  },
+  {
+    "path": "data/benchmarks/sle_v1/inputs/excluded_minima.csv",
+    "source": "data/output/20261203/hybrid_gp_nrtl/01_temperature_gp/inputs/excluded_minima.csv",
+    "sha256": "ecd59823560f9054548761c44ed00d594ab3f58a8fc2d6de80b64af04df12f77"
+  },
+  {
+    "path": "data/benchmarks/sle_v1/inputs/pure_properties.csv",
+    "source": "data/output/20261203/hybrid_gp_nrtl/01_temperature_gp/inputs/pure_properties.csv",
+    "sha256": "1426db9ee203fdf297ebe9e6bf057baef527194c8fc89ef3d7b83672de605a5b"
+  },
+  {
+    "path": "data/benchmarks/nrtl_v1/inputs/retained_observations.csv",
+    "source": "data/output/20261203/fixed_property_code11_nrtl/inputs/retained_observations.csv",
+    "sha256": "ec43649ae36252560a558ccf6c04b0376a99e89ca01196fc032935afd3c7c919"
+  },
+  {
+    "path": "data/benchmarks/nrtl_v1/inputs/fixed_pure_properties.csv",
+    "source": "data/output/20261203/fixed_property_code11_nrtl/inputs/fixed_pure_properties.csv",
+    "sha256": "1426db9ee203fdf297ebe9e6bf057baef527194c8fc89ef3d7b83672de605a5b"
+  },
+  {
+    "path": "data/benchmarks/nrtl_v1/inputs/excluded_minima.csv",
+    "source": "data/output/20261203/fixed_property_code11_nrtl/inputs/excluded_minima.csv",
+    "sha256": "b4e3affef7e44e3d5cc4b4a77d59579b3ea9b8d7b014ba54acde5d9576969add"
+  },
+  {
+    "path": "data/benchmarks/nrtl_v1/binary_parameters.csv",
+    "source": "data/output/20261203/fixed_property_code11_nrtl/binary_parameters.csv",
+    "sha256": "df8ef0afd4462448dff2c0c93f5a2a0998acb89ad051a96c917ca91e174f3fd8"
+  },
+  {
+    "path": "data/benchmarks/nrtl_v1/inputs/retained_mixture_uncertainty_policy.csv",
+    "source": "data/output/20261202/source_only_uncertainty_comparison/inputs/retained_mixture_uncertainty_policy.csv",
+    "sha256": "725af56c021c02eb2fb2c6ad7a48a1bcde7017445def53ea10fb10565f8769e8"
+  }
+]

@@ -1,0 +1,4 @@
+# Optional pinned Code 11 / GPflow runtime, in addition to requirements-sle.txt.
+gpflow==2.9.2
+tensorflow==2.15.1
+tensorflow-probability==0.23.0

@@ -1,2 +1,13 @@
 AGENTS.md
 ARCHITECTURE.md
+
+# Generated files and local research archives; frozen benchmarks live in data/benchmarks.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+~$*
+*:Zone.Identifier
+.vscode/
+data/output/
+data/archive/

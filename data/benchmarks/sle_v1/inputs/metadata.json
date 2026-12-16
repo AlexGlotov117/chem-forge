@@ -1,0 +1,140 @@
+{
+  "study_date_local": "2026-12-03",
+  "export_version": 1,
+  "authoritative_frozen_protocol": "data/output/20261201/mixture_generalization_191815/protocol.json",
+  "prior_protocol_sha256": "46d3639c648eccaef922d4ada182ca55009239bbad771b061dfe32cb607cf5ae",
+  "source_hashes": {
+    "data/output/20261203/fixed_property_code11_nrtl/inputs/retained_observations.csv": "ec43649ae36252560a558ccf6c04b0376a99e89ca01196fc032935afd3c7c919",
+    "data/output/20261203/fixed_property_code11_nrtl/inputs/fixed_pure_properties.csv": "1426db9ee203fdf297ebe9e6bf057baef527194c8fc89ef3d7b83672de605a5b",
+    "data/output/20261203/fixed_property_code11_nrtl/inputs/excluded_minima.csv": "b4e3affef7e44e3d5cc4b4a77d59579b3ea9b8d7b014ba54acde5d9576969add",
+    "data/output/20261201/mixture_generalization_191815/protocol.json": "46d3639c648eccaef922d4ada182ca55009239bbad771b061dfe32cb607cf5ae",
+    "data/output/20261201/mixture_generalization_191815/inputs/mixture_quality_and_split.csv": "5389cddd16084047c9a3bf66b361ec9baea7e0a1f4055dd51296ab5d6f637473",
+    "data/output/20261125/sle_gp_stages_073903_404443/training_data.csv": "2da08662ce4190b714fa1c9bb8e333fb92ed3b3ac9e68c58842f01a482f9297d",
+    "data/output/20261202/source_only_uncertainty_comparison/inputs/retained_mixture_uncertainty_policy.csv": "725af56c021c02eb2fb2c6ad7a48a1bcde7017445def53ea10fb10565f8769e8",
+    "data/input/mixture_literature.xlsx": "7a8c3eec3034b298cf46b2eb0b6df4ef3acc158c1d40262cbfbeeb8aff855ef2",
+    "data/input/pure_component_literature.xlsx": "8d57b5c7519f9ecfbc8b43d9a22bc88ef5f716472d3f765af0ef11bad86e87d9",
+    "data/input/pure_component_literature_averaged.xlsx": "efee3ceaf1183387c6de3c54ec8596da10b2e6abc7a7e61a1c24c4a6b8802249"
+  },
+  "observation_identity": [
+    "system",
+    "source_row",
+    "component_index"
+  ],
+  "component_order": "x1 is stored component-1 mole fraction; component_index 0 uses x_i=x1, index 1 uses x_i=1-x1",
+  "retained_observations": 253,
+  "retained_mixtures": 30,
+  "pure_compounds": 19,
+  "excluded_minima": 30,
+  "sparse_training_observations": 120,
+  "composition_heldout_observations": 133,
+  "role_counts": [
+    {
+      "role": "cold_component_challenge",
+      "mixtures": 1,
+      "retained_observations": 8,
+      "sparse_training_observations": 4,
+      "composition_heldout_observations": 4
+    },
+    {
+      "role": "conditional_property_challenge",
+      "mixtures": 1,
+      "retained_observations": 8,
+      "sparse_training_observations": 4,
+      "composition_heldout_observations": 4
+    },
+    {
+      "role": "excluded_quality",
+      "mixtures": 7,
+      "retained_observations": 59,
+      "sparse_training_observations": 28,
+      "composition_heldout_observations": 31
+    },
+    {
+      "role": "primary_test",
+      "mixtures": 4,
+      "retained_observations": 34,
+      "sparse_training_observations": 16,
+      "composition_heldout_observations": 18
+    },
+    {
+      "role": "train",
+      "mixtures": 14,
+      "retained_observations": 119,
+      "sparse_training_observations": 56,
+      "composition_heldout_observations": 63
+    },
+    {
+      "role": "validation",
+      "mixtures": 3,
+      "retained_observations": 25,
+      "sparse_training_observations": 12,
+      "composition_heldout_observations": 13
+    }
+  ],
+  "stage1": {
+    "mixtures": 17,
+    "retained_observations": 144,
+    "sparse_fit_observations": 68,
+    "composition_test_observations": 76,
+    "training_system_role": "14 frozen training mixtures:119 retained rows,56 sparse train,63 composition-heldout",
+    "validation_system_role": "3 frozen validation mixtures:25 retained rows,12 sparse train,13 composition-heldout",
+    "caution": "A local sparse fit within a validation or test mixture consumes target-mixture labels and is not zero-shot transfer"
+  },
+  "stage2": {
+    "training_systems": [
+      "potassium chloride + lithium chloride",
+      "tetrabutylammonium chloride + hexadecanoic acid",
+      "tetrabutylammonium chloride + tetradecanoic acid",
+      "tetraethylammonium chloride + 1-(2-hydroxyethyl)-3-methylimidazolium chloride",
+      "tetraethylammonium chloride + benzylcholine chloride",
+      "tetraethylammonium chloride + choline acetate",
+      "tetramethylammonium chloride + 1-ethyl-3-methylimidazolium chloride",
+      "tetramethylammonium chloride + tetraethylammonium bromide",
+      "tetramethylammonium chloride + tetrapropylammonium bromide",
+      "tetrapropylammonium chloride + 1-ethyl-3-methylimidazolium chloride",
+      "tetrapropylammonium chloride + choline acetate",
+      "urea + tetrabutylammonium bromide",
+      "urea + tetrabutylammonium chloride",
+      "urea + tetramethylammonium bromide"
+    ],
+    "validation_systems": [
+      "tetraethylammonium chloride + 1-ethyl-3-methylimidazolium chloride",
+      "tetramethylammonium chloride + benzylcholine chloride",
+      "tetramethylammonium chloride + 1-(2-hydroxyethyl)-3-methylimidazolium chloride"
+    ],
+    "primary_test_systems": [
+      "urea + tetraethylammonium chloride",
+      "urea + tetramethylammonium chloride",
+      "urea + tetrapropylammonium chloride",
+      "tetramethylammonium chloride + tetraethylammonium chloride"
+    ],
+    "fit_data": "Use every retained row of the14 training mixtures (119); validation25 rows only for model selection; primary34 rows untouched until configuration locked",
+    "final_refit": "After locking configuration, training+validation refit is allowed before one final matched retrospective primary evaluation"
+  },
+  "reserved_legacy_system": [
+    "tetramethylammonium chloride + tetrapropylammonium chloride"
+  ],
+  "legacy_system_observations_in_export": 0,
+  "no_new_branch_assignment": true,
+  "minima_used_in_fitting": false,
+  "sparse_selection": "Preserved original two points nearest observed branch-composition midpoint; exact Source Row matches, not newly selected by model outcomes",
+  "leakage_caveat": "Historical branch assignments and eligibility used full data; selected x coverage is retrospective/transductive. Outer systems were historically examined; this is not a pristine prospective blind test.",
+  "source_uncertainty": "Only supplied source pure-property spreads and reported mixture scales; missing source SD remains unassigned and conditionally fixed. Preserve shared compound draws across mixtures/methods.",
+  "reported_temperature_proxy": "u(T)<1K represented as Gaussian SD=1K; other reported numeric uncertainty has unspecified coverage and retains earlier SD interpretation",
+  "numerical_temperature_tolerance_K": 0.1,
+  "numerical_tolerance_is_physical_uncertainty": false,
+  "numerical_tolerance_is_sampled": false,
+  "additional_assumed_mixture_sd_K": 0.0,
+  "pure_property_provenance": "Some supplied fusion estimates are SLE-derived; source fields and citations unchanged. Given properties do not establish independent measurements.",
+  "older_transfer_minimum_policy": "Older transfer study included training-only unknown minima; this export preserves latest30 minimum exclusions, so old scores are contextual unless recomputed on this row contract",
+  "target_temperature_leakage": "Direct GP(x,T) and hybrid GP(T) must solve SLE for unknown prediction T; actual heldout T cannot be used as a prediction feature or root-selection guide",
+  "exports": [
+    "observations.csv",
+    "pure_properties.csv",
+    "source_uncertainty.csv",
+    "frozen_roles.csv",
+    "excluded_minima.csv",
+    "metadata.json"
+  ],
+  "protected_sources_unchanged": true
+}

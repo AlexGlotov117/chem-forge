@@ -39,22 +39,33 @@ def _to_j_per_mol(value, unit):
 def _read_pure_properties(path):
     melting = pd.read_excel(path, sheet_name="Melting Point")
     fusion = pd.read_excel(path, sheet_name="Enthalpy of Fusion")
-    required = {"Full Name", "Symbol", "SMILES", "Value", "Value Unit",
-                "Value Uncertainty", "Uncertainty Unit", "Value Source"}
+    required = {"Full Name", "Symbol", "SMILES", "Value",
+                "Value Uncertainty", "Value Source"}
     for sheet_name, frame in (("Melting Point", melting), ("Enthalpy of Fusion", fusion)):
         missing = required - set(frame.columns)
         if missing:
             raise ValueError(f"{sheet_name} sheet is missing columns: {sorted(missing)}")
 
+    def unit_columns(frame):
+        value_unit = "Value Unit" if "Value Unit" in frame.columns else "Unit"
+        uncertainty_unit = (
+            "Uncertainty Unit" if "Uncertainty Unit" in frame.columns else "Unit.1"
+        )
+        missing = {value_unit, uncertainty_unit} - set(frame.columns)
+        if missing:
+            raise ValueError(f"Pure-property sheet is missing unit columns: {sorted(missing)}")
+        return value_unit, uncertainty_unit
+
     def index_property(frame, converter):
         output = {}
+        value_unit_column, uncertainty_unit_column = unit_columns(frame)
         for _, row in frame.iterrows():
             smiles = str(row["SMILES"]).strip()
             if not smiles or smiles.lower() == "nan":
                 continue
             try:
-                value = converter(row["Value"], row["Value Unit"])
-                uncertainty = converter(row["Value Uncertainty"], row["Uncertainty Unit"])
+                value = converter(row["Value"], row[value_unit_column])
+                uncertainty = converter(row["Value Uncertainty"], row[uncertainty_unit_column])
             except (TypeError, ValueError):
                 continue
             if np.isfinite(value) and value > 0:

@@ -1,0 +1,32 @@
+system,own_branch_RMSE_K,stable_RMSE_K,n_assigned,component0_points,component1_points,competing_overtops_over_1K,negative_observed_span_slopes,observed_span_slope_reversals,quality_eligible,legacy_holdout,role,retained_observations,sparse_training_observations,retained_composition_test_observations,stage1_use,retained_in_local_observation_export,stage2_training,stage2_validation,stage2_primary_test
+potassium chloride + lithium chloride,1.1778544335736305,1.2914995094206427,11,7,4,0,0,0,True,False,train,11,4,7,True,True,True,False,False
+tetrabutylammonium chloride + hexadecanoic acid,0.5404985367904581,0.7161902860768197,8,4,4,0,0,0,True,False,train,8,4,4,True,True,True,False,False
+tetrabutylammonium chloride + octadecanoic acid,0.9010612037638565,0.917829482455019,8,4,4,0,0,0,True,False,cold_component_challenge,8,4,4,False,True,False,False,False
+tetrabutylammonium chloride + tetradecanoic acid,0.564905234728438,0.8901747999078325,8,4,4,0,0,0,True,False,train,8,4,4,True,True,True,False,False
+tetraethylammonium chloride + 1-(2-hydroxyethyl)-3-methylimidazolium chloride,1.9643794990457653,1.8903341615299327,8,5,3,0,0,0,True,False,train,8,4,4,True,True,True,False,False
+tetraethylammonium chloride + 1-ethyl-3-methylimidazolium chloride,1.6997624163797995,1.6250828615374586,9,6,3,0,0,0,True,False,validation,9,4,5,True,True,False,True,False
+tetraethylammonium chloride + benzylcholine chloride,0.780588548816815,0.8246207773839013,8,6,2,0,0,0,True,False,train,8,4,4,True,True,True,False,False
+tetraethylammonium chloride + choline acetate,1.7934491822593457,1.7133229627416162,8,6,2,0,0,0,True,False,train,8,4,4,True,True,True,False,False
+tetraethylammonium chloride + methylcholine chloride,3.0565843757764406,4.383229326112851,9,7,2,0,0,0,False,False,excluded_quality,9,4,5,False,True,False,False,False
+tetramethylammonium chloride + 1-(2-hydroxyethyl)-3-methylimidazolium chloride,1.859733373981456,1.872774350786924,8,5,3,0,0,0,True,False,validation,8,4,4,True,True,False,True,False
+tetramethylammonium chloride + 1-ethyl-3-methylimidazolium chloride,1.327089248772283,1.3111886821011094,9,6,3,0,0,0,True,False,train,9,4,5,True,True,True,False,False
+tetramethylammonium chloride + benzylcholine chloride,0.9242643977667888,0.880099748153106,8,6,2,0,0,0,True,False,validation,8,4,4,True,True,False,True,False
+tetramethylammonium chloride + choline acetate,2.146181027415903,2.911203794272599,8,6,2,0,0,0,False,False,excluded_quality,8,4,4,False,True,False,False,False
+tetramethylammonium chloride + methylcholine chloride,2.978396488721564,3.9394502584564384,9,7,2,0,0,0,False,False,excluded_quality,9,4,5,False,True,False,False,False
+tetramethylammonium chloride + tetraethylammonium bromide,0.7497608811078407,0.8687738723307278,9,6,3,0,0,0,True,False,train,9,4,5,True,True,True,False,False
+tetramethylammonium chloride + tetraethylammonium chloride,1.1007154209005934,1.048446475158994,10,6,4,0,0,0,True,False,primary_test,10,4,6,False,True,False,False,True
+tetramethylammonium chloride + tetrapropylammonium bromide,1.003128826909356,1.0747201450234414,9,6,3,0,0,0,True,False,train,9,4,5,True,True,True,False,False
+tetramethylammonium chloride + tetrapropylammonium chloride,20.047134365529622,26.047015760932457,10,6,4,0,0,0,False,True,legacy_external_challenge,0,0,0,False,False,False,False,False
+tetrapropylammonium chloride + 1-(2-hydroxyethyl)-3-methylimidazolium chloride,2.1680512399109624,2.743611954531799,8,5,3,0,0,0,False,False,excluded_quality,8,4,4,False,True,False,False,False
+tetrapropylammonium chloride + 1-ethyl-3-methylimidazolium chloride,1.7617852626791837,1.7431043526386951,9,7,2,0,0,0,True,False,train,9,4,5,True,True,True,False,False
+tetrapropylammonium chloride + benzylcholine chloride,1.39384694204176,1.318159257749173,8,6,2,0,0,0,True,False,conditional_property_challenge,8,4,4,False,True,False,False,False
+tetrapropylammonium chloride + choline acetate,1.7601521530604474,2.1217992937642243,8,6,2,0,0,0,True,False,train,8,4,4,True,True,True,False,False
+tetrapropylammonium chloride + methylcholine chloride,2.483294892242727,2.367502812602786,9,7,2,0,0,0,False,False,excluded_quality,9,4,5,False,True,False,False,False
+urea + tetrabutylammonium bromide,1.237634439987392,1.1827069364135183,8,3,5,0,0,0,True,False,train,8,4,4,True,True,True,False,False
+urea + tetrabutylammonium chloride,1.7287566799192131,2.175272686588623,8,3,5,0,0,0,True,False,train,8,4,4,True,True,True,False,False
+urea + tetraethylammonium bromide,2.1702578407900552,3.1480484755896136,8,3,5,0,0,0,False,False,excluded_quality,8,4,4,False,True,False,False,False
+urea + tetraethylammonium chloride,1.048594441858327,1.0718999438616084,8,4,4,0,0,0,True,False,primary_test,8,4,4,False,True,False,False,True
+urea + tetramethylammonium bromide,0.8558462881527094,0.8136769104320404,8,3,5,0,0,0,True,False,train,8,4,4,True,True,True,False,False
+urea + tetramethylammonium chloride,1.260485486192194,1.2849773825357602,8,4,4,0,0,0,True,False,primary_test,8,4,4,False,True,False,False,True
+urea + tetrapropylammonium bromide,2.259710461813857,3.2180672344450705,8,3,5,0,0,0,False,False,excluded_quality,8,4,4,False,True,False,False,False
+urea + tetrapropylammonium chloride,1.0750610870619992,1.1042220963680425,8,4,4,0,0,0,True,False,primary_test,8,4,4,False,True,False,False,True

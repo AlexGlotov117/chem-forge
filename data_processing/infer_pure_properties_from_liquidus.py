@@ -63,11 +63,16 @@ def _literature_properties_by_name(path):
         (melting, "Tm", _to_kelvin),
         (fusion, "Hfus", _to_j_per_mol),
     ):
+        value_unit_column = "Value Unit" if "Value Unit" in frame.columns else "Unit"
+        if value_unit_column not in frame.columns:
+            raise ValueError(f"Pure-property sheet is missing a value-unit column: {list(frame.columns)}")
         for _, row in frame.iterrows():
             name = str(row["Full Name"]).strip().lower()
             try:
-                value = converter(row["Value"], row["Value Unit"])
+                value = converter(row["Value"], row[value_unit_column])
             except (TypeError, ValueError):
+                continue
+            if not np.isfinite(value):
                 continue
             output.setdefault(name, {})[prop] = float(value)
             output[name][f"{prop}_source"] = row["Value Source"]

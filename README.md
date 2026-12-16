@@ -1,3 +1,11 @@
+# Eutectics research workflows
+
+Start with [the two supported research milestones](docs/MILESTONES.md): (1) activity/NRTL/GP comparisons and SLE reconstruction, and (2) joint pure-property/mixture fitting. Both have a fresh-run entry point in `workflows/run_milestones.py`, frozen inputs under `data/benchmarks`, and documented uncertainty/holdout limitations.
+
+The joint model is a working research prototype; property identifiability and uncertainty calibration remain unresolved. [Cleanup details](docs/CLEANUP_20261216.md) explain what was removed or archived. The existing framework description below is retained.
+
+---
+
 # ⚗️ ChemForge
 
 **ChemForge** is a modular Python meta-framework for constructing custom chemical property prediction pipelines, on-the-fly surrogate models, and database-driven estimation workflows.
